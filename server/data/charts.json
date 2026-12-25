@@ -1,10 +1,58 @@
 {
- "updatedAt": 1798176473720,
+ "updatedAt": 1798205296467,
  "tabs": [
   {
    "id": "global",
    "label": "Global",
    "tracks": [
+    {
+     "yt": "JGwWNGJdvx8",
+     "id": "yt-JGwWNGJdvx8",
+     "kind": "video",
+     "title": "Shape of You",
+     "rawTitle": "Ed Sheeran - Shape of You (Official Music Video)",
+     "artist": "Ed Sheeran",
+     "album": "Ritmo",
+     "genre": "Pop",
+     "moods": [],
+     "dur": 264,
+     "views": 6870000000,
+     "thumb": "https://i.ytimg.com/vi/JGwWNGJdvx8/hqdefault.jpg",
+     "external": true,
+     "rank": 1
+    },
+    {
+     "yt": "OPf0YbXqDm0",
+     "id": "yt-OPf0YbXqDm0",
+     "kind": "video",
+     "title": "Uptown Funk ft. Bruno Mars",
+     "rawTitle": "Mark Ronson - Uptown Funk (Official Video) ft. Bruno Mars",
+     "artist": "Mark Ronson",
+     "album": "Ritmo",
+     "genre": "Pop",
+     "moods": [],
+     "dur": 271,
+     "views": 5970000000,
+     "thumb": "https://i.ytimg.com/vi/OPf0YbXqDm0/hqdefault.jpg",
+     "external": true,
+     "rank": 2
+    },
+    {
+     "yt": "2Vv-BfVoq4g",
+     "id": "yt-2Vv-BfVoq4g",
+     "kind": "video",
+     "title": "Perfect",
+     "rawTitle": "Ed Sheeran - Perfect (Official Music Video)",
+     "artist": "Ed Sheeran",
+     "album": "Ritmo",
+     "genre": "Pop",
+     "moods": [],
+     "dur": 282,
+     "views": 4292000000,
+     "thumb": "https://i.ytimg.com/vi/2Vv-BfVoq4g/hqdefault.jpg",
+     "external": true,
+     "rank": 3
+    },
     {
      "yt": "lp-EO5I60KA",
      "id": "yt-lp-EO5I60KA",
@@ -19,39 +67,23 @@
      "views": 4077000000,
      "thumb": "https://i.ytimg.com/vi/lp-EO5I60KA/hqdefault.jpg",
      "external": true,
-     "rank": 1
+     "rank": 4
     },
     {
-     "yt": "34Na4j8AVgA",
-     "id": "yt-34Na4j8AVgA",
+     "yt": "XXYlFuWEuKI",
+     "id": "yt-XXYlFuWEuKI",
      "kind": "video",
-     "title": "Starboy ft. Daft Punk",
-     "rawTitle": "The Weeknd - Starboy ft. Daft Punk (Official Video)",
+     "title": "Save Your Tears",
+     "rawTitle": "The Weeknd - Save Your Tears (Official Music Video)",
      "artist": "The Weeknd",
      "album": "Ritmo",
-     "genre": "Electrónica",
+     "genre": "R&B",
      "moods": [],
-     "dur": 274,
-     "views": 2838000000,
-     "thumb": "https://i.ytimg.com/vi/34Na4j8AVgA/hqdefault.jpg",
+     "dur": 249,
+     "views": 2363000000,
+     "thumb": "https://i.ytimg.com/vi/XXYlFuWEuKI/hqdefault.jpg",
      "external": true,
-     "rank": 2
-    },
-    {
-     "yt": "PMivT7MJ41M",
-     "id": "yt-PMivT7MJ41M",
-     "kind": "video",
-     "title": "That’s What I Like",
-     "rawTitle": "Bruno Mars - That’s What I Like [Official Music Video]",
-     "artist": "Bruno Mars",
-     "album": "Ritmo",
-     "genre": "Pop",
-     "moods": [],
-     "dur": 211,
-     "views": 2585000000,
-     "thumb": "https://i.ytimg.com/vi/PMivT7MJ41M/hqdefault.jpg",
-     "external": true,
-     "rank": 3
+     "rank": 5
     },
     {
      "yt": "yzTuBuRdAyA",
@@ -67,7 +99,7 @@
      "views": 2347000000,
      "thumb": "https://i.ytimg.com/vi/yzTuBuRdAyA/hqdefault.jpg",
      "external": true,
-     "rank": 4
+     "rank": 6
     },
     {
      "yt": "YykjpeuMNEk",
@@ -83,7 +115,7 @@
      "views": 2320000000,
      "thumb": "https://i.ytimg.com/vi/YykjpeuMNEk/hqdefault.jpg",
      "external": true,
-     "rank": 5
+     "rank": 7
     },
     {
      "yt": "LjhCEhWiKXk",
@@ -99,7 +131,7 @@
      "views": 2245000000,
      "thumb": "https://i.ytimg.com/vi/LjhCEhWiKXk/hqdefault.jpg",
      "external": true,
-     "rank": 6
+     "rank": 8
     },
     {
      "yt": "1G4isv_Fylg",
@@ -115,7 +147,7 @@
      "views": 2125000000,
      "thumb": "https://i.ytimg.com/vi/1G4isv_Fylg/hqdefault.jpg",
      "external": true,
-     "rank": 7
+     "rank": 9
     },
     {
      "yt": "UqyT8IEBkvY",
@@ -131,7 +163,7 @@
      "views": 1828000000,
      "thumb": "https://i.ytimg.com/vi/UqyT8IEBkvY/hqdefault.jpg",
      "external": true,
-     "rank": 8
+     "rank": 10
     },
     {
      "yt": "QtXby3twMmI",
@@ -147,7 +179,23 @@
      "views": 1806000000,
      "thumb": "https://i.ytimg.com/vi/QtXby3twMmI/hqdefault.jpg",
      "external": true,
-     "rank": 9
+     "rank": 11
+    },
+    {
+     "yt": "ekzHIouo8Q4",
+     "id": "yt-ekzHIouo8Q4",
+     "kind": "video",
+     "title": "When I Was Your Man",
+     "rawTitle": "Bruno Mars - When I Was Your Man (Official Music Video)",
+     "artist": "Bruno Mars",
+     "album": "Ritmo",
+     "genre": "Pop",
+     "moods": [],
+     "dur": 235,
+     "views": 1595000000,
+     "thumb": "https://i.ytimg.com/vi/ekzHIouo8Q4/hqdefault.jpg",
+     "external": true,
+     "rank": 12
     },
     {
      "yt": "nSDgHBxUbVQ",
@@ -163,7 +211,7 @@
      "views": 1545000000,
      "thumb": "https://i.ytimg.com/vi/nSDgHBxUbVQ/hqdefault.jpg",
      "external": true,
-     "rank": 10
+     "rank": 13
     },
     {
      "yt": "qFLhGq0060w",
@@ -179,7 +227,7 @@
      "views": 1511000000,
      "thumb": "https://i.ytimg.com/vi/qFLhGq0060w/hqdefault.jpg",
      "external": true,
-     "rank": 11
+     "rank": 14
     },
     {
      "yt": "yKNxeF4KMsY",
@@ -195,7 +243,7 @@
      "views": 1403000000,
      "thumb": "https://i.ytimg.com/vi/yKNxeF4KMsY/hqdefault.jpg",
      "external": true,
-     "rank": 12
+     "rank": 15
     },
     {
      "yt": "RB-RcX5DS5A",
@@ -211,23 +259,7 @@
      "views": 1385000000,
      "thumb": "https://i.ytimg.com/vi/RB-RcX5DS5A/hqdefault.jpg",
      "external": true,
-     "rank": 13
-    },
-    {
-     "yt": "e-fA-gBCkj0",
-     "id": "yt-e-fA-gBCkj0",
-     "kind": "video",
-     "title": "Locked Out Of Heaven",
-     "rawTitle": "Bruno Mars - Locked Out Of Heaven (Official Music Video)",
-     "artist": "Bruno Mars",
-     "album": "Ritmo",
-     "genre": "Pop",
-     "moods": [],
-     "dur": 235,
-     "views": 1336000000,
-     "thumb": "https://i.ytimg.com/vi/e-fA-gBCkj0/hqdefault.jpg",
-     "external": true,
-     "rank": 14
+     "rank": 16
     },
     {
      "yt": "SR6iYWJxHqs",
@@ -243,7 +275,7 @@
      "views": 1289000000,
      "thumb": "https://i.ytimg.com/vi/SR6iYWJxHqs/hqdefault.jpg",
      "external": true,
-     "rank": 15
+     "rank": 17
     },
     {
      "yt": "VPRjCeoBqrI",
@@ -259,7 +291,7 @@
      "views": 1135000000,
      "thumb": "https://i.ytimg.com/vi/VPRjCeoBqrI/hqdefault.jpg",
      "external": true,
-     "rank": 16
+     "rank": 18
     },
     {
      "yt": "M4ZoCHID9GI",
@@ -275,7 +307,7 @@
      "views": 1114000000,
      "thumb": "https://i.ytimg.com/vi/M4ZoCHID9GI/hqdefault.jpg",
      "external": true,
-     "rank": 17
+     "rank": 19
     },
     {
      "yt": "4NRXx6U8ABQ",
@@ -291,7 +323,7 @@
      "views": 1096000000,
      "thumb": "https://i.ytimg.com/vi/4NRXx6U8ABQ/hqdefault.jpg",
      "external": true,
-     "rank": 18
+     "rank": 20
     },
     {
      "yt": "dvgZkm1xWPE",
@@ -307,7 +339,7 @@
      "views": 1095000000,
      "thumb": "https://i.ytimg.com/vi/dvgZkm1xWPE/hqdefault.jpg",
      "external": true,
-     "rank": 19
+     "rank": 21
     },
     {
      "yt": "waU75jdUnYw",
@@ -323,7 +355,7 @@
      "views": 836000000,
      "thumb": "https://i.ytimg.com/vi/waU75jdUnYw/hqdefault.jpg",
      "external": true,
-     "rank": 20
+     "rank": 22
     },
     {
      "yt": "nPvuNsRccVw",
@@ -339,7 +371,7 @@
      "views": 787000000,
      "thumb": "https://i.ytimg.com/vi/nPvuNsRccVw/hqdefault.jpg",
      "external": true,
-     "rank": 21
+     "rank": 23
     },
     {
      "yt": "orJSJGHjBLI",
@@ -355,7 +387,7 @@
      "views": 761000000,
      "thumb": "https://i.ytimg.com/vi/orJSJGHjBLI/hqdefault.jpg",
      "external": true,
-     "rank": 22
+     "rank": 24
     },
     {
      "yt": "k4V3Mo61fJM",
@@ -371,23 +403,7 @@
      "views": 751000000,
      "thumb": "https://i.ytimg.com/vi/k4V3Mo61fJM/hqdefault.jpg",
      "external": true,
-     "rank": 23
-    },
-    {
-     "yt": "K0ibBPhiaG0",
-     "id": "yt-K0ibBPhiaG0",
-     "kind": "video",
-     "title": "Castle On The Hill",
-     "rawTitle": "Ed Sheeran - Castle On The Hill [Official Music Video]",
-     "artist": "Ed Sheeran",
-     "album": "Ritmo",
-     "genre": "Pop",
-     "moods": [],
-     "dur": 288,
-     "views": 592000000,
-     "thumb": "https://i.ytimg.com/vi/K0ibBPhiaG0/hqdefault.jpg",
-     "external": true,
-     "rank": 24
+     "rank": 25
     },
     {
      "yt": "d020hcWA_Wg",
@@ -403,7 +419,7 @@
      "views": 588000000,
      "thumb": "https://i.ytimg.com/vi/d020hcWA_Wg/hqdefault.jpg",
      "external": true,
-     "rank": 25
+     "rank": 26
     },
     {
      "yt": "eiDiKwbGfIY",
@@ -419,7 +435,7 @@
      "views": 573000000,
      "thumb": "https://i.ytimg.com/vi/eiDiKwbGfIY/hqdefault.jpg",
      "external": true,
-     "rank": 26
+     "rank": 27
     },
     {
      "yt": "f1r0XZLNlGQ",
@@ -435,7 +451,7 @@
      "views": 509000000,
      "thumb": "https://i.ytimg.com/vi/f1r0XZLNlGQ/hqdefault.jpg",
      "external": true,
-     "rank": 27
+     "rank": 28
     },
     {
      "yt": "kwwdY1bp-Ck",
@@ -448,12 +464,12 @@
      "genre": "Pop",
      "moods": [],
      "dur": 190,
-     "views": 498000000,
+     "views": 499000000,
      "thumb": "https://i.ytimg.com/vi/kwwdY1bp-Ck/hqdefault.jpg",
      "external": true,
      "decade": "2020s",
      "_score": 96,
-     "rank": 28
+     "rank": 29
     },
     {
      "yt": "Il0S8BoucSA",
@@ -469,7 +485,55 @@
      "views": 440000000,
      "thumb": "https://i.ytimg.com/vi/Il0S8BoucSA/hqdefault.jpg",
      "external": true,
-     "rank": 29
+     "rank": 30
+    },
+    {
+     "yt": "xe_iCkFsQKE",
+     "id": "yt-xe_iCkFsQKE",
+     "kind": "video",
+     "title": "Earned It (from Fifty Shades Of Grey)",
+     "rawTitle": "The Weeknd - Earned It (from Fifty Shades Of Grey) (Official Lyric Video)",
+     "artist": "The Weeknd",
+     "album": "Ritmo",
+     "genre": "R&B",
+     "moods": [],
+     "dur": 252,
+     "views": 354000000,
+     "thumb": "https://i.ytimg.com/vi/xe_iCkFsQKE/hqdefault.jpg",
+     "external": true,
+     "rank": 31
+    },
+    {
+     "yt": "JgDNFQ2RaLQ",
+     "id": "yt-JgDNFQ2RaLQ",
+     "kind": "video",
+     "title": "Sapphire",
+     "rawTitle": "Ed Sheeran - Sapphire (Official Music Video)",
+     "artist": "Ed Sheeran",
+     "album": "Ritmo",
+     "genre": "Pop",
+     "moods": [],
+     "dur": 184,
+     "views": 348000000,
+     "thumb": "https://i.ytimg.com/vi/JgDNFQ2RaLQ/hqdefault.jpg",
+     "external": true,
+     "rank": 32
+    },
+    {
+     "yt": "p1JmzB6E-C8",
+     "id": "yt-p1JmzB6E-C8",
+     "kind": "video",
+     "title": "photograph // sub español",
+     "rawTitle": "Ed Sheeran - photograph // sub español",
+     "artist": "Young Lost Subs",
+     "album": "Ritmo",
+     "genre": "Hip-Hop",
+     "moods": [],
+     "dur": 261,
+     "views": 347000000,
+     "thumb": "https://i.ytimg.com/vi/p1JmzB6E-C8/hqdefault.jpg",
+     "external": true,
+     "rank": 33
     },
     {
      "yt": "gnIZ7RMuLpU",
@@ -485,39 +549,7 @@
      "views": 330000000,
      "thumb": "https://i.ytimg.com/vi/gnIZ7RMuLpU/hqdefault.jpg",
      "external": true,
-     "rank": 30
-    },
-    {
-     "yt": "5EpyN_6dqyk",
-     "id": "yt-5EpyN_6dqyk",
-     "kind": "video",
-     "title": "The Weeknd, Playboi Carti - Timeless",
-     "rawTitle": "The Weeknd, Playboi Carti - Timeless (Official Video)",
-     "artist": "The Weeknd",
-     "album": "Ritmo",
-     "genre": "R&B",
-     "moods": [],
-     "dur": 257,
-     "views": 327000000,
-     "thumb": "https://i.ytimg.com/vi/5EpyN_6dqyk/hqdefault.jpg",
-     "external": true,
-     "rank": 31
-    },
-    {
-     "yt": "OlStmta0Vh4",
-     "id": "yt-OlStmta0Vh4",
-     "kind": "video",
-     "title": "I Was Never There feat. Gesaffelstein",
-     "rawTitle": "The Weeknd - I Was Never There feat. Gesaffelstein (Official Audio)",
-     "artist": "The Weeknd",
-     "album": "Ritmo",
-     "genre": "R&B",
-     "moods": [],
-     "dur": 242,
-     "views": 308000000,
-     "thumb": "https://i.ytimg.com/vi/OlStmta0Vh4/hqdefault.jpg",
-     "external": true,
-     "rank": 32
+     "rank": 34
     },
     {
      "yt": "cNGjD0VG4R8",
@@ -533,23 +565,7 @@
      "views": 235000000,
      "thumb": "https://i.ytimg.com/vi/cNGjD0VG4R8/hqdefault.jpg",
      "external": true,
-     "rank": 33
-    },
-    {
-     "yt": "kPhpHvnnn0Q",
-     "id": "yt-kPhpHvnnn0Q",
-     "kind": "video",
-     "title": "Perfect",
-     "rawTitle": "Ed Sheeran - Perfect (Lyrics)",
-     "artist": "7clouds",
-     "album": "Ritmo",
-     "genre": "Pop",
-     "moods": [],
-     "dur": 264,
-     "views": 227000000,
-     "thumb": "https://i.ytimg.com/vi/kPhpHvnnn0Q/hqdefault.jpg",
-     "external": true,
-     "rank": 34
+     "rank": 35
     },
     {
      "yt": "lY5V4hSLWY8",
@@ -565,7 +581,7 @@
      "views": 199000000,
      "thumb": "https://i.ytimg.com/vi/lY5V4hSLWY8/hqdefault.jpg",
      "external": true,
-     "rank": 35
+     "rank": 36
     },
     {
      "yt": "mrV8kK5t0V8",
@@ -581,23 +597,23 @@
      "views": 197000000,
      "thumb": "https://i.ytimg.com/vi/mrV8kK5t0V8/hqdefault.jpg",
      "external": true,
-     "rank": 36
+     "rank": 37
     },
     {
-     "yt": "2fDzCWNS3ig",
-     "id": "yt-2fDzCWNS3ig",
+     "yt": "liTfD88dbCo",
+     "id": "yt-liTfD88dbCo",
      "kind": "video",
-     "title": "Out of Time",
-     "rawTitle": "The Weeknd - Out of Time (Official Video)",
-     "artist": "The Weeknd",
+     "title": "Shape of You",
+     "rawTitle": "Ed Sheeran - Shape of You (Lyrics)",
+     "artist": "7clouds",
      "album": "Ritmo",
-     "genre": "R&B",
+     "genre": "Pop",
      "moods": [],
-     "dur": 234,
-     "views": 173000000,
-     "thumb": "https://i.ytimg.com/vi/2fDzCWNS3ig/hqdefault.jpg",
+     "dur": 232,
+     "views": 192000000,
+     "thumb": "https://i.ytimg.com/vi/liTfD88dbCo/hqdefault.jpg",
      "external": true,
-     "rank": 37
+     "rank": 38
     },
     {
      "yt": "xCkf2L7gFnI",
@@ -615,53 +631,37 @@
      "external": true,
      "decade": null,
      "_score": 91,
-     "rank": 38
-    },
-    {
-     "yt": "Q_yuO8UNGmY",
-     "id": "yt-Q_yuO8UNGmY",
-     "kind": "video",
-     "title": "Merry Christmas",
-     "rawTitle": "Ed Sheeran & Elton John - Merry Christmas [Official Video]",
-     "artist": "Ed Sheeran",
-     "album": "Ritmo",
-     "genre": "Pop",
-     "moods": [],
-     "dur": 210,
-     "views": 130000000,
-     "thumb": "https://i.ytimg.com/vi/Q_yuO8UNGmY/hqdefault.jpg",
-     "external": true,
      "rank": 39
     },
     {
-     "yt": "HpphFd_mzXE",
-     "id": "yt-HpphFd_mzXE",
+     "yt": "o9PuAm7d0PA",
+     "id": "yt-o9PuAm7d0PA",
      "kind": "video",
-     "title": "Photograph",
-     "rawTitle": "Ed Sheeran - Photograph (Lyrics)",
-     "artist": "7clouds",
+     "title": "Wicked Games",
+     "rawTitle": "The Weeknd - Wicked Games",
+     "artist": "The Weeknd",
      "album": "Ritmo",
-     "genre": "Hip-Hop",
+     "genre": "R&B",
      "moods": [],
-     "dur": 258,
-     "views": 99000000,
-     "thumb": "https://i.ytimg.com/vi/HpphFd_mzXE/hqdefault.jpg",
+     "dur": 332,
+     "views": 110000000,
+     "thumb": "https://i.ytimg.com/vi/o9PuAm7d0PA/hqdefault.jpg",
      "external": true,
      "rank": 40
     },
     {
-     "yt": "fXSovfzyx28",
-     "id": "yt-fXSovfzyx28",
+     "yt": "8ex38L8xtNI",
+     "id": "yt-8ex38L8xtNI",
      "kind": "video",
-     "title": "Life In Technicolor ii",
-     "rawTitle": "Coldplay - Life In Technicolor ii (Official Video)",
-     "artist": "Coldplay",
+     "title": "House Of Balloons / Glass Table Girls",
+     "rawTitle": "The Weeknd - House Of Balloons / Glass Table Girls",
+     "artist": "The Weeknd",
      "album": "Ritmo",
-     "genre": "Pop",
+     "genre": "Electrónica",
      "moods": [],
-     "dur": 267,
-     "views": 71000000,
-     "thumb": "https://i.ytimg.com/vi/fXSovfzyx28/hqdefault.jpg",
+     "dur": 413,
+     "views": 81000000,
+     "thumb": "https://i.ytimg.com/vi/8ex38L8xtNI/hqdefault.jpg",
      "external": true,
      "rank": 41
     },
@@ -687,6 +687,45 @@
      "rank": 42
     },
     {
+     "yt": "AhSEA30GSOw",
+     "id": "yt-AhSEA30GSOw",
+     "kind": "video",
+     "title": "Una Aventura",
+     "rawTitle": "Ozuna - Una Aventura (Video Oficial)",
+     "artist": "Ozuna",
+     "album": "Ritmo",
+     "genre": "Reggaetón",
+     "moods": [
+      "Fiesta latina",
+      "Fiesta"
+     ],
+     "dur": 190,
+     "views": 46000000,
+     "thumb": "https://i.ytimg.com/vi/AhSEA30GSOw/hqdefault.jpg",
+     "external": true,
+     "decade": null,
+     "_score": 92,
+     "rank": 43
+    },
+    {
+     "yt": "2ZTcvsdMR1c",
+     "id": "yt-2ZTcvsdMR1c",
+     "kind": "video",
+     "title": "Heaven Baby ft. ZAYN",
+     "rawTitle": "Ayra Starr - Heaven Baby ft. ZAYN",
+     "artist": "Ayra Starr y zayn",
+     "album": "Ritmo",
+     "genre": "Pop",
+     "moods": [],
+     "dur": 165,
+     "views": 46000000,
+     "thumb": "https://i.ytimg.com/vi/2ZTcvsdMR1c/hqdefault.jpg",
+     "external": true,
+     "decade": null,
+     "_score": 92,
+     "rank": 44
+    },
+    {
      "yt": "1l7wbZmdtys",
      "id": "yt-1l7wbZmdtys",
      "kind": "video",
@@ -700,40 +739,6 @@
      "views": 25000000,
      "thumb": "https://i.ytimg.com/vi/1l7wbZmdtys/hqdefault.jpg",
      "external": true,
-     "rank": 43
-    },
-    {
-     "yt": "XMPgVZtADtQ",
-     "id": "yt-XMPgVZtADtQ",
-     "kind": "video",
-     "title": "Thinking out Loud",
-     "rawTitle": "Ed Sheeran - Thinking out Loud (Lyrics)",
-     "artist": "7clouds",
-     "album": "Ritmo",
-     "genre": "Pop",
-     "moods": [],
-     "dur": 276,
-     "views": 23000000,
-     "thumb": "https://i.ytimg.com/vi/XMPgVZtADtQ/hqdefault.jpg",
-     "external": true,
-     "rank": 44
-    },
-    {
-     "yt": "TdeqCTybqU4",
-     "id": "yt-TdeqCTybqU4",
-     "kind": "video",
-     "title": "Cuídala",
-     "rawTitle": "La Adictiva - Cuídala",
-     "artist": "La Adictiva",
-     "album": "Ritmo",
-     "genre": "Pop",
-     "moods": [],
-     "dur": 205,
-     "views": 12000000,
-     "thumb": "https://i.ytimg.com/vi/TdeqCTybqU4/hqdefault.jpg",
-     "external": true,
-     "decade": null,
-     "_score": 92,
      "rank": 45
     },
     {
@@ -775,6 +780,24 @@
      "rank": 47
     },
     {
+     "yt": "tpWyR_MaFDQ",
+     "id": "yt-tpWyR_MaFDQ",
+     "kind": "video",
+     "title": "Velito el Bufón, El Dany MG - \"Te echo de menos\"",
+     "rawTitle": "Velito el Bufón, El Dany MG - \"Te echo de menos\" | Official Video",
+     "artist": "Velito el Bufón y 2 más",
+     "album": "Ritmo",
+     "genre": "Pop",
+     "moods": [],
+     "dur": 164,
+     "views": 4700000,
+     "thumb": "https://i.ytimg.com/vi/tpWyR_MaFDQ/hqdefault.jpg",
+     "external": true,
+     "decade": null,
+     "_score": 88,
+     "rank": 48
+    },
+    {
      "yt": "nHgCw1h6NmA",
      "id": "yt-nHgCw1h6NmA",
      "kind": "video",
@@ -790,40 +813,24 @@
      "external": true,
      "decade": null,
      "_score": 88,
-     "rank": 48
-    },
-    {
-     "yt": "1yLkTRP46WQ",
-     "id": "yt-1yLkTRP46WQ",
-     "kind": "video",
-     "title": "Si Te Sabes El Tiktok Baila! 2025-2026",
-     "rawTitle": "Si Te Sabes El Tiktok Baila! 2025-2026",
-     "artist": "mashup 2026",
-     "album": "Ritmo",
-     "genre": "Pop",
-     "moods": [],
-     "dur": 222,
-     "views": 2000000,
-     "thumb": "https://i.ytimg.com/vi/1yLkTRP46WQ/hqdefault.jpg",
-     "external": true,
-     "decade": "2020s",
-     "_score": 88,
      "rank": 49
     },
     {
-     "yt": "YercPQ6h1cg",
-     "id": "yt-YercPQ6h1cg",
+     "yt": "-kvp4kwdUr0",
+     "id": "yt--kvp4kwdUr0",
      "kind": "video",
-     "title": "Lo Arriesgo Todo",
-     "rawTitle": "Bruno Mars - Lo Arriesgo Todo (Lyric Video) | CantoYo",
-     "artist": "CantoYo Video Lyrics",
+     "title": "LA BEBÉ (Prod. By Dj Jerry) #Repaton",
+     "rawTitle": "BEBESHITO - LA BEBÉ (Prod. By Dj Jerry) [Official Video by La Formula] #Repaton",
+     "artist": "Planet Records Cuba / Miami",
      "album": "Ritmo",
      "genre": "Pop",
      "moods": [],
-     "dur": 209,
-     "views": 1500000,
-     "thumb": "https://i.ytimg.com/vi/YercPQ6h1cg/hqdefault.jpg",
+     "dur": 185,
+     "views": 3300000,
+     "thumb": "https://i.ytimg.com/vi/-kvp4kwdUr0/hqdefault.jpg",
      "external": true,
+     "decade": null,
+     "_score": 83,
      "rank": 50
     }
    ]
@@ -929,22 +936,6 @@
      "rank": 6
     },
     {
-     "yt": "V1Pl8CzNzCw",
-     "id": "yt-V1Pl8CzNzCw",
-     "kind": "video",
-     "title": "lovely",
-     "rawTitle": "Billie Eilish, Khalid - lovely",
-     "artist": "Billie Eilish",
-     "album": "Ritmo",
-     "genre": "Pop",
-     "moods": [],
-     "dur": 201,
-     "views": 2554000000,
-     "thumb": "https://i.ytimg.com/vi/V1Pl8CzNzCw/hqdefault.jpg",
-     "external": true,
-     "rank": 7
-    },
-    {
      "yt": "SXiSVQZLje8",
      "id": "yt-SXiSVQZLje8",
      "kind": "video",
@@ -958,7 +949,7 @@
      "views": 2514000000,
      "thumb": "https://i.ytimg.com/vi/SXiSVQZLje8/hqdefault.jpg",
      "external": true,
-     "rank": 8
+     "rank": 7
     },
     {
      "yt": "VuNIsY6JdUw",
@@ -974,7 +965,7 @@
      "views": 1772000000,
      "thumb": "https://i.ytimg.com/vi/VuNIsY6JdUw/hqdefault.jpg",
      "external": true,
-     "rank": 9
+     "rank": 8
     },
     {
      "yt": "QYh6mYIJG2Y",
@@ -990,7 +981,7 @@
      "views": 1664000000,
      "thumb": "https://i.ytimg.com/vi/QYh6mYIJG2Y/hqdefault.jpg",
      "external": true,
-     "rank": 10
+     "rank": 9
     },
     {
      "yt": "nSDgHBxUbVQ",
@@ -1005,6 +996,22 @@
      "dur": 275,
      "views": 1545000000,
      "thumb": "https://i.ytimg.com/vi/nSDgHBxUbVQ/hqdefault.jpg",
+     "external": true,
+     "rank": 10
+    },
+    {
+     "yt": "DyDfgMOUjCI",
+     "id": "yt-DyDfgMOUjCI",
+     "kind": "video",
+     "title": "bad guy",
+     "rawTitle": "Billie Eilish - bad guy",
+     "artist": "Billie Eilish",
+     "album": "Ritmo",
+     "genre": "Pop",
+     "moods": [],
+     "dur": 206,
+     "views": 1364000000,
+     "thumb": "https://i.ytimg.com/vi/DyDfgMOUjCI/hqdefault.jpg",
      "external": true,
      "rank": 11
     },
@@ -1137,6 +1144,22 @@
      "rank": 19
     },
     {
+     "yt": "Mgfe5tIwOj0",
+     "id": "yt-Mgfe5tIwOj0",
+     "kind": "video",
+     "title": "IDGAF",
+     "rawTitle": "Dua Lipa - IDGAF (Official Music Video)",
+     "artist": "Dua Lipa",
+     "album": "Ritmo",
+     "genre": "Pop",
+     "moods": [],
+     "dur": 231,
+     "views": 917000000,
+     "thumb": "https://i.ytimg.com/vi/Mgfe5tIwOj0/hqdefault.jpg",
+     "external": true,
+     "rank": 20
+    },
+    {
      "yt": "g5qU7p7yOY8",
      "id": "yt-g5qU7p7yOY8",
      "kind": "video",
@@ -1150,23 +1173,23 @@
      "views": 907000000,
      "thumb": "https://i.ytimg.com/vi/g5qU7p7yOY8/hqdefault.jpg",
      "external": true,
-     "rank": 20
+     "rank": 21
     },
     {
-     "yt": "oygrmJFKYZY",
-     "id": "yt-oygrmJFKYZY",
+     "yt": "gBRi6aZJGj4",
+     "id": "yt-gBRi6aZJGj4",
      "kind": "video",
-     "title": "Don't Start Now",
-     "rawTitle": "Dua Lipa - Don't Start Now (Official Music Video)",
-     "artist": "Dua Lipa",
+     "title": "Bellyache",
+     "rawTitle": "Billie Eilish - Bellyache (Official Music Video)",
+     "artist": "Billie Eilish",
      "album": "Ritmo",
      "genre": "Pop",
      "moods": [],
-     "dur": 182,
-     "views": 785000000,
-     "thumb": "https://i.ytimg.com/vi/oygrmJFKYZY/hqdefault.jpg",
+     "dur": 211,
+     "views": 764000000,
+     "thumb": "https://i.ytimg.com/vi/gBRi6aZJGj4/hqdefault.jpg",
      "external": true,
-     "rank": 21
+     "rank": 22
     },
     {
      "yt": "orJSJGHjBLI",
@@ -1182,7 +1205,7 @@
      "views": 761000000,
      "thumb": "https://i.ytimg.com/vi/orJSJGHjBLI/hqdefault.jpg",
      "external": true,
-     "rank": 22
+     "rank": 23
     },
     {
      "yt": "-rey3m8SWQI",
@@ -1197,22 +1220,6 @@
      "dur": 205,
      "views": 709000000,
      "thumb": "https://i.ytimg.com/vi/-rey3m8SWQI/hqdefault.jpg",
-     "external": true,
-     "rank": 23
-    },
-    {
-     "yt": "Nj2U6rhnucI",
-     "id": "yt-Nj2U6rhnucI",
-     "kind": "video",
-     "title": "Break My Heart",
-     "rawTitle": "Dua Lipa - Break My Heart (Official Video)",
-     "artist": "Dua Lipa",
-     "album": "Ritmo",
-     "genre": "Pop",
-     "moods": [],
-     "dur": 230,
-     "views": 700000000,
-     "thumb": "https://i.ytimg.com/vi/Nj2U6rhnucI/hqdefault.jpg",
      "external": true,
      "rank": 24
     },
@@ -1233,6 +1240,22 @@
      "rank": 25
     },
     {
+     "yt": "tCXGJQYZ9JA",
+     "id": "yt-tCXGJQYZ9JA",
+     "kind": "video",
+     "title": "Delicate",
+     "rawTitle": "Taylor Swift - Delicate",
+     "artist": "Taylor Swift",
+     "album": "Ritmo",
+     "genre": "Pop",
+     "moods": [],
+     "dur": 235,
+     "views": 610000000,
+     "thumb": "https://i.ytimg.com/vi/tCXGJQYZ9JA/hqdefault.jpg",
+     "external": true,
+     "rank": 26
+    },
+    {
      "yt": "eiDiKwbGfIY",
      "id": "yt-eiDiKwbGfIY",
      "kind": "video",
@@ -1245,22 +1268,6 @@
      "dur": 334,
      "views": 573000000,
      "thumb": "https://i.ytimg.com/vi/eiDiKwbGfIY/hqdefault.jpg",
-     "external": true,
-     "rank": 26
-    },
-    {
-     "yt": "9HDEHj2yzew",
-     "id": "yt-9HDEHj2yzew",
-     "kind": "video",
-     "title": "Physical",
-     "rawTitle": "Dua Lipa - Physical (Official Video)",
-     "artist": "Dua Lipa",
-     "album": "Ritmo",
-     "genre": "Pop",
-     "moods": [],
-     "dur": 244,
-     "views": 528000000,
-     "thumb": "https://i.ytimg.com/vi/9HDEHj2yzew/hqdefault.jpg",
      "external": true,
      "rank": 27
     },
@@ -1313,38 +1320,6 @@
      "rank": 30
     },
     {
-     "yt": "kHLHSlExFis",
-     "id": "yt-kHLHSlExFis",
-     "kind": "video",
-     "title": "God is a woman",
-     "rawTitle": "Ariana Grande - God is a woman (Official Video)",
-     "artist": "Ariana Grande",
-     "album": "Ritmo",
-     "genre": "Pop",
-     "moods": [],
-     "dur": 242,
-     "views": 439000000,
-     "thumb": "https://i.ytimg.com/vi/kHLHSlExFis/hqdefault.jpg",
-     "external": true,
-     "rank": 31
-    },
-    {
-     "yt": "l08Zw-RY__Q",
-     "id": "yt-l08Zw-RY__Q",
-     "kind": "video",
-     "title": "WILDFLOWER",
-     "rawTitle": "Billie Eilish - WILDFLOWER (Official Lyric Video)",
-     "artist": "Billie Eilish",
-     "album": "Ritmo",
-     "genre": "Pop",
-     "moods": [],
-     "dur": 262,
-     "views": 420000000,
-     "thumb": "https://i.ytimg.com/vi/l08Zw-RY__Q/hqdefault.jpg",
-     "external": true,
-     "rank": 32
-    },
-    {
      "yt": "KNtJGQkC-WI",
      "id": "yt-KNtJGQkC-WI",
      "kind": "video",
@@ -1355,10 +1330,28 @@
      "genre": "Pop",
      "moods": [],
      "dur": 284,
-     "views": 408000000,
+     "views": 409000000,
      "thumb": "https://i.ytimg.com/vi/KNtJGQkC-WI/hqdefault.jpg",
      "external": true,
-     "rank": 33
+     "rank": 31
+    },
+    {
+     "yt": "oBofuVYDoG4",
+     "id": "yt-oBofuVYDoG4",
+     "kind": "video",
+     "title": "Soltera",
+     "rawTitle": "Shakira - Soltera (Official Video)",
+     "artist": "Shakira",
+     "album": "Ritmo",
+     "genre": "Pop",
+     "moods": [],
+     "dur": 249,
+     "views": 391000000,
+     "thumb": "https://i.ytimg.com/vi/oBofuVYDoG4/hqdefault.jpg",
+     "external": true,
+     "decade": null,
+     "_score": 96,
+     "rank": 32
     },
     {
      "yt": "JgDNFQ2RaLQ",
@@ -1374,23 +1367,55 @@
      "views": 348000000,
      "thumb": "https://i.ytimg.com/vi/JgDNFQ2RaLQ/hqdefault.jpg",
      "external": true,
+     "rank": 33
+    },
+    {
+     "yt": "p1JmzB6E-C8",
+     "id": "yt-p1JmzB6E-C8",
+     "kind": "video",
+     "title": "photograph // sub español",
+     "rawTitle": "Ed Sheeran - photograph // sub español",
+     "artist": "Young Lost Subs",
+     "album": "Ritmo",
+     "genre": "Hip-Hop",
+     "moods": [],
+     "dur": 261,
+     "views": 347000000,
+     "thumb": "https://i.ytimg.com/vi/p1JmzB6E-C8/hqdefault.jpg",
+     "external": true,
      "rank": 34
     },
     {
-     "yt": "suAR1PYFNYA",
-     "id": "yt-suAR1PYFNYA",
+     "yt": "xAWDqdpOlu8",
+     "id": "yt-xAWDqdpOlu8",
      "kind": "video",
-     "title": "Houdini",
-     "rawTitle": "Dua Lipa - Houdini (Official Music Video)",
-     "artist": "Dua Lipa",
+     "title": "WILDFLOWER",
+     "rawTitle": "Billie Eilish – WILDFLOWER (Live Performance from Amazon Music’s Songline)",
+     "artist": "Billie Eilish",
      "album": "Ritmo",
      "genre": "Pop",
      "moods": [],
-     "dur": 189,
-     "views": 274000000,
-     "thumb": "https://i.ytimg.com/vi/suAR1PYFNYA/hqdefault.jpg",
+     "dur": 288,
+     "views": 286000000,
+     "thumb": "https://i.ytimg.com/vi/xAWDqdpOlu8/hqdefault.jpg",
      "external": true,
      "rank": 35
+    },
+    {
+     "yt": "cW8VLC9nnTo",
+     "id": "yt-cW8VLC9nnTo",
+     "kind": "video",
+     "title": "What Was I Made For?",
+     "rawTitle": "Billie Eilish - What Was I Made For? (Official Music Video)",
+     "artist": "Billie Eilish",
+     "album": "Ritmo",
+     "genre": "Pop",
+     "moods": [],
+     "dur": 249,
+     "views": 270000000,
+     "thumb": "https://i.ytimg.com/vi/cW8VLC9nnTo/hqdefault.jpg",
+     "external": true,
+     "rank": 36
     },
     {
      "yt": "BY_XwvKogC8",
@@ -1406,7 +1431,7 @@
      "views": 257000000,
      "thumb": "https://i.ytimg.com/vi/BY_XwvKogC8/hqdefault.jpg",
      "external": true,
-     "rank": 36
+     "rank": 37
     },
     {
      "yt": "3DcoC8p9az8",
@@ -1419,10 +1444,26 @@
      "genre": "Pop",
      "moods": [],
      "dur": 214,
-     "views": 251000000,
+     "views": 252000000,
      "thumb": "https://i.ytimg.com/vi/3DcoC8p9az8/hqdefault.jpg",
      "external": true,
-     "rank": 37
+     "rank": 38
+    },
+    {
+     "yt": "b1kbLwvqugk",
+     "id": "yt-b1kbLwvqugk",
+     "kind": "video",
+     "title": "Hero",
+     "rawTitle": "Taylor Swift - Anti-Hero (Official Music Video)",
+     "artist": "Taylor Swift",
+     "album": "Ritmo",
+     "genre": "Pop",
+     "moods": [],
+     "dur": 310,
+     "views": 250000000,
+     "thumb": "https://i.ytimg.com/vi/b1kbLwvqugk/hqdefault.jpg",
+     "external": true,
+     "rank": 39
     },
     {
      "yt": "cNGjD0VG4R8",
@@ -1438,39 +1479,39 @@
      "views": 235000000,
      "thumb": "https://i.ytimg.com/vi/cNGjD0VG4R8/hqdefault.jpg",
      "external": true,
-     "rank": 38
+     "rank": 40
     },
     {
-     "yt": "u9raS7-NisU",
-     "id": "yt-u9raS7-NisU",
+     "yt": "liTfD88dbCo",
+     "id": "yt-liTfD88dbCo",
      "kind": "video",
-     "title": "Daylight",
-     "rawTitle": "Taylor Swift - Daylight (Official Audio)",
-     "artist": "Taylor Swift",
+     "title": "Shape of You",
+     "rawTitle": "Ed Sheeran - Shape of You (Lyrics)",
+     "artist": "7clouds",
      "album": "Ritmo",
      "genre": "Pop",
      "moods": [],
-     "dur": 295,
-     "views": 138000000,
-     "thumb": "https://i.ytimg.com/vi/u9raS7-NisU/hqdefault.jpg",
+     "dur": 232,
+     "views": 192000000,
+     "thumb": "https://i.ytimg.com/vi/liTfD88dbCo/hqdefault.jpg",
      "external": true,
-     "rank": 39
+     "rank": 41
     },
     {
-     "yt": "41ZY18JqI2A",
-     "id": "yt-41ZY18JqI2A",
+     "yt": "FAfxTvlq87s",
+     "id": "yt-FAfxTvlq87s",
      "kind": "video",
-     "title": "Shakira, Ed Sheeran, Beéle - Hips Don't Lie (Anniversary Version)",
-     "rawTitle": "Shakira, Ed Sheeran, Beéle - Hips Don't Lie (Anniversary Version)",
-     "artist": "Shakira y 2 más",
+     "title": "'Be The One'",
+     "rawTitle": "Dua Lipa - 'Be The One' (Live At Capital's Summertime Ball 2017)",
+     "artist": "Capital",
      "album": "Ritmo",
-     "genre": "K-Pop",
+     "genre": "Pop",
      "moods": [],
-     "dur": 217,
-     "views": 133000000,
-     "thumb": "https://i.ytimg.com/vi/41ZY18JqI2A/hqdefault.jpg",
+     "dur": 289,
+     "views": 175000000,
+     "thumb": "https://i.ytimg.com/vi/FAfxTvlq87s/hqdefault.jpg",
      "external": true,
-     "rank": 40
+     "rank": 42
     },
     {
      "yt": "82-jTNka3uc",
@@ -1486,39 +1527,39 @@
      "views": 131000000,
      "thumb": "https://i.ytimg.com/vi/82-jTNka3uc/hqdefault.jpg",
      "external": true,
-     "rank": 41
+     "rank": 43
     },
     {
-     "yt": "eB6txyhHFG4",
-     "id": "yt-eB6txyhHFG4",
+     "yt": "MB3VkzPdgLA",
+     "id": "yt-MB3VkzPdgLA",
      "kind": "video",
-     "title": "yes, and?",
-     "rawTitle": "Ariana Grande - yes, and? (official music video)",
+     "title": "LUNCH",
+     "rawTitle": "Billie Eilish - LUNCH (Official Music Video)",
+     "artist": "Billie Eilish",
+     "album": "Ritmo",
+     "genre": "Pop",
+     "moods": [],
+     "dur": 203,
+     "views": 106000000,
+     "thumb": "https://i.ytimg.com/vi/MB3VkzPdgLA/hqdefault.jpg",
+     "external": true,
+     "rank": 44
+    },
+    {
+     "yt": "Km__cJEJ3JI",
+     "id": "yt-Km__cJEJ3JI",
+     "kind": "video",
+     "title": "needy",
+     "rawTitle": "Ariana Grande - needy (Audio)",
      "artist": "Ariana Grande",
      "album": "Ritmo",
      "genre": "Pop",
      "moods": [],
-     "dur": 275,
-     "views": 125000000,
-     "thumb": "https://i.ytimg.com/vi/eB6txyhHFG4/hqdefault.jpg",
+     "dur": 173,
+     "views": 90000000,
+     "thumb": "https://i.ytimg.com/vi/Km__cJEJ3JI/hqdefault.jpg",
      "external": true,
-     "rank": 42
-    },
-    {
-     "yt": "a9cyG_yfh1k",
-     "id": "yt-a9cyG_yfh1k",
-     "kind": "video",
-     "title": "Illusion",
-     "rawTitle": "Dua Lipa - Illusion (Official Music Video)",
-     "artist": "Dua Lipa",
-     "album": "Ritmo",
-     "genre": "Pop",
-     "moods": [],
-     "dur": 187,
-     "views": 101000000,
-     "thumb": "https://i.ytimg.com/vi/a9cyG_yfh1k/hqdefault.jpg",
-     "external": true,
-     "rank": 43
+     "rank": 45
     },
     {
      "yt": "afSgBNwmZrQ",
@@ -1534,7 +1575,7 @@
      "views": 41000000,
      "thumb": "https://i.ytimg.com/vi/afSgBNwmZrQ/hqdefault.jpg",
      "external": true,
-     "rank": 44
+     "rank": 46
     },
     {
      "yt": "hDU4GB1PTxc",
@@ -1550,7 +1591,7 @@
      "views": 38000000,
      "thumb": "https://i.ytimg.com/vi/hDU4GB1PTxc/hqdefault.jpg",
      "external": true,
-     "rank": 45
+     "rank": 47
     },
     {
      "yt": "mw3kSNIxjqo",
@@ -1565,38 +1606,6 @@
      "dur": 313,
      "views": 37000000,
      "thumb": "https://i.ytimg.com/vi/mw3kSNIxjqo/hqdefault.jpg",
-     "external": true,
-     "rank": 46
-    },
-    {
-     "yt": "KyJEF0AZ2NU",
-     "id": "yt-KyJEF0AZ2NU",
-     "kind": "video",
-     "title": "The 30th",
-     "rawTitle": "Billie Eilish - The 30th (Lyrics)",
-     "artist": "Dan Music",
-     "album": "Ritmo",
-     "genre": "Pop",
-     "moods": [],
-     "dur": 209,
-     "views": 29000000,
-     "thumb": "https://i.ytimg.com/vi/KyJEF0AZ2NU/hqdefault.jpg",
-     "external": true,
-     "rank": 47
-    },
-    {
-     "yt": "ai4eFxFToFA",
-     "id": "yt-ai4eFxFToFA",
-     "kind": "video",
-     "title": "Levitating",
-     "rawTitle": "Dua Lipa - Levitating (En vivo desde México)",
-     "artist": "Dua Lipa",
-     "album": "Ritmo",
-     "genre": "Pop",
-     "moods": [],
-     "dur": 260,
-     "views": 20000000,
-     "thumb": "https://i.ytimg.com/vi/ai4eFxFToFA/hqdefault.jpg",
      "external": true,
      "rank": 48
     },
@@ -1617,18 +1626,18 @@
      "rank": 49
     },
     {
-     "yt": "WyrZYGmoaFM",
-     "id": "yt-WyrZYGmoaFM",
+     "yt": "PNm0hf_zZJY",
+     "id": "yt-PNm0hf_zZJY",
      "kind": "video",
-     "title": "The 30th",
-     "rawTitle": "Billie Eilish - The 30th (Live From Singapore’s Cloud Forest)",
-     "artist": "Billie Eilish",
+     "title": "Oye Mi Amor (Feat. Fher de Maná)",
+     "rawTitle": "Dua Lipa - Oye Mi Amor (Feat. Fher de Maná) [Live From Mexico]",
+     "artist": "Dua Lipa y OficialMana",
      "album": "Ritmo",
      "genre": "Pop",
      "moods": [],
-     "dur": 208,
+     "dur": 299,
      "views": 18000000,
-     "thumb": "https://i.ytimg.com/vi/WyrZYGmoaFM/hqdefault.jpg",
+     "thumb": "https://i.ytimg.com/vi/PNm0hf_zZJY/hqdefault.jpg",
      "external": true,
      "rank": 50
     }
@@ -1729,7 +1738,7 @@
      "genre": "Rock",
      "moods": [],
      "dur": 386,
-     "views": 1726000000,
+     "views": 1727000000,
      "thumb": "https://i.ytimg.com/vi/tAGnKpE4NCI/hqdefault.jpg",
      "external": true,
      "rank": 6
@@ -1969,24 +1978,6 @@
      "rank": 20
     },
     {
-     "yt": "BciS5krYL80",
-     "id": "yt-BciS5krYL80",
-     "kind": "video",
-     "title": "Hotel California",
-     "rawTitle": "Hotel California (2013 Remaster)",
-     "artist": "Eagles",
-     "album": "Ritmo",
-     "genre": "Rock",
-     "moods": [],
-     "dur": 392,
-     "views": 603000000,
-     "thumb": "https://i.ytimg.com/vi/BciS5krYL80/hqdefault.jpg",
-     "external": true,
-     "decade": null,
-     "_score": 89,
-     "rank": 21
-    },
-    {
      "yt": "kijpcUv-b8M",
      "id": "yt-kijpcUv-b8M",
      "kind": "video",
@@ -2000,25 +1991,7 @@
      "views": 541000000,
      "thumb": "https://i.ytimg.com/vi/kijpcUv-b8M/hqdefault.jpg",
      "external": true,
-     "rank": 22
-    },
-    {
-     "yt": "qnkuBUAwfe0",
-     "id": "yt-qnkuBUAwfe0",
-     "kind": "video",
-     "title": "One Last Breath",
-     "rawTitle": "Creed - One Last Breath (Official HD Music Video)",
-     "artist": "Creed",
-     "album": "Ritmo",
-     "genre": "Rock",
-     "moods": [],
-     "dur": 240,
-     "views": 536000000,
-     "thumb": "https://i.ytimg.com/vi/qnkuBUAwfe0/hqdefault.jpg",
-     "external": true,
-     "decade": null,
-     "_score": 96,
-     "rank": 23
+     "rank": 21
     },
     {
      "yt": "Ckom3gf57Yw",
@@ -2034,7 +2007,7 @@
      "views": 490000000,
      "thumb": "https://i.ytimg.com/vi/Ckom3gf57Yw/hqdefault.jpg",
      "external": true,
-     "rank": 24
+     "rank": 22
     },
     {
      "yt": "V7q1jN7k5lg",
@@ -2052,7 +2025,7 @@
      "external": true,
      "decade": null,
      "_score": 89,
-     "rank": 25
+     "rank": 23
     },
     {
      "yt": "Lo2qQmj0_h4",
@@ -2068,7 +2041,7 @@
      "views": 437000000,
      "thumb": "https://i.ytimg.com/vi/Lo2qQmj0_h4/hqdefault.jpg",
      "external": true,
-     "rank": 26
+     "rank": 24
     },
     {
      "yt": "SzimletXB7M",
@@ -2086,7 +2059,7 @@
      "external": true,
      "decade": null,
      "_score": 89,
-     "rank": 27
+     "rank": 25
     },
     {
      "yt": "WM8bTdBs-cw",
@@ -2102,7 +2075,23 @@
      "views": 397000000,
      "thumb": "https://i.ytimg.com/vi/WM8bTdBs-cw/hqdefault.jpg",
      "external": true,
-     "rank": 28
+     "rank": 26
+    },
+    {
+     "yt": "etAIpkdhU9Q",
+     "id": "yt-etAIpkdhU9Q",
+     "kind": "video",
+     "title": "Hells Bells",
+     "rawTitle": "AC/DC - Hells Bells (Official 4K Video)",
+     "artist": "AC/DC",
+     "album": "Ritmo",
+     "genre": "Rock",
+     "moods": [],
+     "dur": 310,
+     "views": 365000000,
+     "thumb": "https://i.ytimg.com/vi/etAIpkdhU9Q/hqdefault.jpg",
+     "external": true,
+     "rank": 27
     },
     {
      "yt": "azdwsXLmrHE",
@@ -2118,7 +2107,7 @@
      "views": 364000000,
      "thumb": "https://i.ytimg.com/vi/azdwsXLmrHE/hqdefault.jpg",
      "external": true,
-     "rank": 29
+     "rank": 28
     },
     {
      "yt": "pkcJEvMcnEg",
@@ -2134,7 +2123,7 @@
      "views": 339000000,
      "thumb": "https://i.ytimg.com/vi/pkcJEvMcnEg/hqdefault.jpg",
      "external": true,
-     "rank": 30
+     "rank": 29
     },
     {
      "yt": "2ZBtPf7FOoM",
@@ -2150,7 +2139,7 @@
      "views": 333000000,
      "thumb": "https://i.ytimg.com/vi/2ZBtPf7FOoM/hqdefault.jpg",
      "external": true,
-     "rank": 31
+     "rank": 30
     },
     {
      "yt": "vbvyNnw8Qjg",
@@ -2166,7 +2155,7 @@
      "views": 324000000,
      "thumb": "https://i.ytimg.com/vi/vbvyNnw8Qjg/hqdefault.jpg",
      "external": true,
-     "rank": 32
+     "rank": 31
     },
     {
      "yt": "dpmAY059TTY",
@@ -2182,23 +2171,7 @@
      "views": 319000000,
      "thumb": "https://i.ytimg.com/vi/dpmAY059TTY/hqdefault.jpg",
      "external": true,
-     "rank": 33
-    },
-    {
-     "yt": "HlEuo9aR7Qo",
-     "id": "yt-HlEuo9aR7Qo",
-     "kind": "video",
-     "title": "Sweet Child O' Mine (Alternate Version)",
-     "rawTitle": "Guns N' Roses - Sweet Child O' Mine (Alternate Version)",
-     "artist": "Guns N' Roses",
-     "album": "Ritmo",
-     "genre": "Rock",
-     "moods": [],
-     "dur": 312,
-     "views": 316000000,
-     "thumb": "https://i.ytimg.com/vi/HlEuo9aR7Qo/hqdefault.jpg",
-     "external": true,
-     "rank": 34
+     "rank": 32
     },
     {
      "yt": "n6P0SitRwy8",
@@ -2214,7 +2187,7 @@
      "views": 313000000,
      "thumb": "https://i.ytimg.com/vi/n6P0SitRwy8/hqdefault.jpg",
      "external": true,
-     "rank": 35
+     "rank": 33
     },
     {
      "yt": "o-0ygW-B_gI",
@@ -2230,7 +2203,7 @@
      "views": 297000000,
      "thumb": "https://i.ytimg.com/vi/o-0ygW-B_gI/hqdefault.jpg",
      "external": true,
-     "rank": 36
+     "rank": 34
     },
     {
      "yt": "Xwy-3aI435o",
@@ -2248,23 +2221,7 @@
      "external": true,
      "decade": null,
      "_score": 96,
-     "rank": 37
-    },
-    {
-     "yt": "xRQnJyP77tY",
-     "id": "yt-xRQnJyP77tY",
-     "kind": "video",
-     "title": "Shoot To Thrill (Iron Man 2 Version)",
-     "rawTitle": "AC/DC - Shoot To Thrill (Iron Man 2 Version)",
-     "artist": "AC/DC",
-     "album": "Ritmo",
-     "genre": "Rock",
-     "moods": [],
-     "dur": 333,
-     "views": 231000000,
-     "thumb": "https://i.ytimg.com/vi/xRQnJyP77tY/hqdefault.jpg",
-     "external": true,
-     "rank": 38
+     "rank": 35
     },
     {
      "yt": "B_HSa1dEL9s",
@@ -2280,23 +2237,7 @@
      "views": 229000000,
      "thumb": "https://i.ytimg.com/vi/B_HSa1dEL9s/hqdefault.jpg",
      "external": true,
-     "rank": 39
-    },
-    {
-     "yt": "zO6D_BAuYCI",
-     "id": "yt-zO6D_BAuYCI",
-     "kind": "video",
-     "title": "Crazy Little Thing Called Love",
-     "rawTitle": "Queen - Crazy Little Thing Called Love (Official Video Remastered)",
-     "artist": "Queen Official",
-     "album": "Ritmo",
-     "genre": "Rock",
-     "moods": [],
-     "dur": 171,
-     "views": 227000000,
-     "thumb": "https://i.ytimg.com/vi/zO6D_BAuYCI/hqdefault.jpg",
-     "external": true,
-     "rank": 40
+     "rank": 36
     },
     {
      "yt": "PiZHNw1MtzI",
@@ -2312,7 +2253,7 @@
      "views": 213000000,
      "thumb": "https://i.ytimg.com/vi/PiZHNw1MtzI/hqdefault.jpg",
      "external": true,
-     "rank": 41
+     "rank": 37
     },
     {
      "yt": "4_fvXrgAm1A",
@@ -2328,23 +2269,25 @@
      "views": 205000000,
      "thumb": "https://i.ytimg.com/vi/4_fvXrgAm1A/hqdefault.jpg",
      "external": true,
-     "rank": 42
+     "rank": 38
     },
     {
-     "yt": "PbgKEjNBHqM",
-     "id": "yt-PbgKEjNBHqM",
+     "yt": "NgEJ9gMxP90",
+     "id": "yt-NgEJ9gMxP90",
      "kind": "video",
-     "title": "In Bloom",
-     "rawTitle": "Nirvana - In Bloom (Official Music Video)",
-     "artist": "Nirvana",
+     "title": "Tren Al Sur",
+     "rawTitle": "Tren Al Sur",
+     "artist": "Los Prisioneros",
      "album": "Ritmo",
      "genre": "Rock",
      "moods": [],
-     "dur": 298,
-     "views": 195000000,
-     "thumb": "https://i.ytimg.com/vi/PbgKEjNBHqM/hqdefault.jpg",
+     "dur": 337,
+     "views": 189000000,
+     "thumb": "https://i.ytimg.com/vi/NgEJ9gMxP90/hqdefault.jpg",
      "external": true,
-     "rank": 43
+     "decade": null,
+     "_score": 89,
+     "rank": 39
     },
     {
      "yt": "k04tX2fvh0o",
@@ -2360,7 +2303,7 @@
      "views": 180000000,
      "thumb": "https://i.ytimg.com/vi/k04tX2fvh0o/hqdefault.jpg",
      "external": true,
-     "rank": 44
+     "rank": 40
     },
     {
      "yt": "gXVGZv9Ya6w",
@@ -2376,7 +2319,7 @@
      "views": 166000000,
      "thumb": "https://i.ytimg.com/vi/gXVGZv9Ya6w/hqdefault.jpg",
      "external": true,
-     "rank": 45
+     "rank": 41
     },
     {
      "yt": "boanuwUMNNQ",
@@ -2392,7 +2335,7 @@
      "views": 158000000,
      "thumb": "https://i.ytimg.com/vi/boanuwUMNNQ/hqdefault.jpg",
      "external": true,
-     "rank": 46
+     "rank": 42
     },
     {
      "yt": "87by1DjfxLw",
@@ -2408,23 +2351,7 @@
      "views": 151000000,
      "thumb": "https://i.ytimg.com/vi/87by1DjfxLw/hqdefault.jpg",
      "external": true,
-     "rank": 47
-    },
-    {
-     "yt": "qv96yJYhk3M",
-     "id": "yt-qv96yJYhk3M",
-     "kind": "video",
-     "title": "You Know You're Right (LP Version)",
-     "rawTitle": "Nirvana - You Know You're Right (LP Version)",
-     "artist": "Nirvana",
-     "album": "Ritmo",
-     "genre": "Rock",
-     "moods": [],
-     "dur": 222,
-     "views": 129000000,
-     "thumb": "https://i.ytimg.com/vi/qv96yJYhk3M/hqdefault.jpg",
-     "external": true,
-     "rank": 48
+     "rank": 43
     },
     {
      "yt": "4VxdufqB9zg",
@@ -2440,7 +2367,7 @@
      "views": 96000000,
      "thumb": "https://i.ytimg.com/vi/4VxdufqB9zg/hqdefault.jpg",
      "external": true,
-     "rank": 49
+     "rank": 44
     },
     {
      "yt": "JTDZ5O5lH_0",
@@ -2456,6 +2383,86 @@
      "views": 88000000,
      "thumb": "https://i.ytimg.com/vi/JTDZ5O5lH_0/hqdefault.jpg",
      "external": true,
+     "rank": 45
+    },
+    {
+     "yt": "dkNfNR1WYMY",
+     "id": "yt-dkNfNR1WYMY",
+     "kind": "video",
+     "title": "The Day That Never Comes",
+     "rawTitle": "Metallica - The Day That Never Comes (Official Music Video)",
+     "artist": "Warner Records Vault",
+     "album": "Ritmo",
+     "genre": "Rock",
+     "moods": [],
+     "dur": 505,
+     "views": 87000000,
+     "thumb": "https://i.ytimg.com/vi/dkNfNR1WYMY/hqdefault.jpg",
+     "external": true,
+     "rank": 46
+    },
+    {
+     "yt": "9MNdOCQYOL8",
+     "id": "yt-9MNdOCQYOL8",
+     "kind": "video",
+     "title": "Whiskey in the Jar (Slane Castle - Meath, Ireland - June 8, 2019)",
+     "rawTitle": "Metallica: Whiskey in the Jar (Slane Castle - Meath, Ireland - June 8, 2019)",
+     "artist": "Metallica",
+     "album": "Ritmo",
+     "genre": "Rock",
+     "moods": [],
+     "dur": 352,
+     "views": 86000000,
+     "thumb": "https://i.ytimg.com/vi/9MNdOCQYOL8/hqdefault.jpg",
+     "external": true,
+     "rank": 47
+    },
+    {
+     "yt": "mBksMIl9Kf0",
+     "id": "yt-mBksMIl9Kf0",
+     "kind": "video",
+     "title": "Thunderstruck",
+     "rawTitle": "AC/DC - Thunderstruck",
+     "artist": "RockHype",
+     "album": "Ritmo",
+     "genre": "Rock",
+     "moods": [],
+     "dur": 294,
+     "views": 19000000,
+     "thumb": "https://i.ytimg.com/vi/mBksMIl9Kf0/hqdefault.jpg",
+     "external": true,
+     "rank": 48
+    },
+    {
+     "yt": "69Wqhhun5_o",
+     "id": "yt-69Wqhhun5_o",
+     "kind": "video",
+     "title": "Smells Like Teen Spirit",
+     "rawTitle": "Nirvana - Smells Like Teen Spirit (Lyrics)",
+     "artist": "7clouds Rock",
+     "album": "Ritmo",
+     "genre": "Rock",
+     "moods": [],
+     "dur": 300,
+     "views": 16000000,
+     "thumb": "https://i.ytimg.com/vi/69Wqhhun5_o/hqdefault.jpg",
+     "external": true,
+     "rank": 49
+    },
+    {
+     "yt": "MXx9S2nDouY",
+     "id": "yt-MXx9S2nDouY",
+     "kind": "video",
+     "title": "You Could Be Mine",
+     "rawTitle": "Guns N' Roses - You Could Be Mine (Official Video HD)",
+     "artist": "convar HUN",
+     "album": "Ritmo",
+     "genre": "Rock",
+     "moods": [],
+     "dur": 379,
+     "views": 15000000,
+     "thumb": "https://i.ytimg.com/vi/MXx9S2nDouY/hqdefault.jpg",
+     "external": true,
      "rank": 50
     }
    ]
@@ -2464,22 +2471,6 @@
    "id": "latino",
    "label": "Latino",
    "tracks": [
-    {
-     "yt": "6Mgqbai3fKo",
-     "id": "yt-6Mgqbai3fKo",
-     "kind": "video",
-     "title": "Chantaje ft. Maluma",
-     "rawTitle": "Shakira - Chantaje (Official Video) ft. Maluma",
-     "artist": "Shakira",
-     "album": "Ritmo",
-     "genre": "Reggaetón",
-     "moods": [],
-     "dur": 200,
-     "views": 3262000000,
-     "thumb": "https://i.ytimg.com/vi/6Mgqbai3fKo/hqdefault.jpg",
-     "external": true,
-     "rank": 1
-    },
     {
      "yt": "t_jHrUE5IOk",
      "id": "yt-t_jHrUE5IOk",
@@ -2494,7 +2485,7 @@
      "views": 2001000000,
      "thumb": "https://i.ytimg.com/vi/t_jHrUE5IOk/hqdefault.jpg",
      "external": true,
-     "rank": 2
+     "rank": 1
     },
     {
      "yt": "DUT5rEU6pqM",
@@ -2510,7 +2501,7 @@
      "views": 1971000000,
      "thumb": "https://i.ytimg.com/vi/DUT5rEU6pqM/hqdefault.jpg",
      "external": true,
-     "rank": 3
+     "rank": 2
     },
     {
      "yt": "TmKh7lAwnBI",
@@ -2523,28 +2514,10 @@
      "genre": "Reggaetón",
      "moods": [],
      "dur": 214,
-     "views": 1844000000,
+     "views": 1845000000,
      "thumb": "https://i.ytimg.com/vi/TmKh7lAwnBI/hqdefault.jpg",
      "external": true,
-     "rank": 4
-    },
-    {
-     "yt": "VMp55KH_3wo",
-     "id": "yt-VMp55KH_3wo",
-     "kind": "video",
-     "title": "La Gozadera ft. Marc Anthony",
-     "rawTitle": "Gente de Zona - La Gozadera (Official Video) ft. Marc Anthony",
-     "artist": "Gente De Zona",
-     "album": "Ritmo",
-     "genre": "Latino",
-     "moods": [],
-     "dur": 241,
-     "views": 1775000000,
-     "thumb": "https://i.ytimg.com/vi/VMp55KH_3wo/hqdefault.jpg",
-     "external": true,
-     "decade": null,
-     "_score": 100,
-     "rank": 5
+     "rank": 3
     },
     {
      "yt": "tbneQDc2H3I",
@@ -2560,7 +2533,7 @@
      "views": 1681000000,
      "thumb": "https://i.ytimg.com/vi/tbneQDc2H3I/hqdefault.jpg",
      "external": true,
-     "rank": 6
+     "rank": 4
     },
     {
      "yt": "jZGpkLElSu8",
@@ -2573,10 +2546,10 @@
      "genre": "Reggaetón",
      "moods": [],
      "dur": 217,
-     "views": 1625000000,
+     "views": 1626000000,
      "thumb": "https://i.ytimg.com/vi/jZGpkLElSu8/hqdefault.jpg",
      "external": true,
-     "rank": 7
+     "rank": 5
     },
     {
      "yt": "QCZZwZQ4qNs",
@@ -2589,26 +2562,26 @@
      "genre": "Reggaetón",
      "moods": [],
      "dur": 196,
-     "views": 1622000000,
+     "views": 1623000000,
      "thumb": "https://i.ytimg.com/vi/QCZZwZQ4qNs/hqdefault.jpg",
      "external": true,
-     "rank": 8
+     "rank": 6
     },
     {
-     "yt": "o3mP3mJDL2k",
-     "id": "yt-o3mP3mJDL2k",
+     "yt": "fcnDmrtj6Sk",
+     "id": "yt-fcnDmrtj6Sk",
      "kind": "video",
-     "title": "Can't Remember to Forget You ft. Rihanna",
-     "rawTitle": "Shakira - Can't Remember to Forget You (Official Video) ft. Rihanna",
-     "artist": "Shakira",
+     "title": "Dai Dai",
+     "rawTitle": "Shakira, Burna Boy - Dai Dai (Official Video)",
+     "artist": "Shakira y 2 más",
      "album": "Ritmo",
      "genre": "Latino",
      "moods": [],
-     "dur": 206,
-     "views": 1455000000,
-     "thumb": "https://i.ytimg.com/vi/o3mP3mJDL2k/hqdefault.jpg",
+     "dur": 241,
+     "views": 1578000000,
+     "thumb": "https://i.ytimg.com/vi/fcnDmrtj6Sk/hqdefault.jpg",
      "external": true,
-     "rank": 9
+     "rank": 7
     },
     {
      "yt": "Xk0wdDTTPA0",
@@ -2624,23 +2597,7 @@
      "views": 1396000000,
      "thumb": "https://i.ytimg.com/vi/Xk0wdDTTPA0/hqdefault.jpg",
      "external": true,
-     "rank": 10
-    },
-    {
-     "yt": "kLpH1nSLJSs",
-     "id": "yt-kLpH1nSLJSs",
-     "kind": "video",
-     "title": "AMORFODA",
-     "rawTitle": "BAD BUNNY - AMORFODA (Video Oficial)",
-     "artist": "Bad Bunny",
-     "album": "Ritmo",
-     "genre": "Reggaetón",
-     "moods": [],
-     "dur": 177,
-     "views": 1266000000,
-     "thumb": "https://i.ytimg.com/vi/kLpH1nSLJSs/hqdefault.jpg",
-     "external": true,
-     "rank": 11
+     "rank": 8
     },
     {
      "yt": "OXq-JP8w5H4",
@@ -2656,7 +2613,7 @@
      "views": 1266000000,
      "thumb": "https://i.ytimg.com/vi/OXq-JP8w5H4/hqdefault.jpg",
      "external": true,
-     "rank": 12
+     "rank": 9
     },
     {
      "yt": "pK060iUFWXg",
@@ -2672,39 +2629,7 @@
      "views": 1251000000,
      "thumb": "https://i.ytimg.com/vi/pK060iUFWXg/hqdefault.jpg",
      "external": true,
-     "rank": 13
-    },
-    {
-     "yt": "2jYEz66J_J4",
-     "id": "yt-2jYEz66J_J4",
-     "kind": "video",
-     "title": "KAROL G, Mariah Angeliq - EL MAKINON",
-     "rawTitle": "KAROL G, Mariah Angeliq - EL MAKINON (Official Video)",
-     "artist": "KAROL G",
-     "album": "Ritmo",
-     "genre": "Reggaetón",
-     "moods": [],
-     "dur": 214,
-     "views": 1219000000,
-     "thumb": "https://i.ytimg.com/vi/2jYEz66J_J4/hqdefault.jpg",
-     "external": true,
-     "rank": 14
-    },
-    {
-     "yt": "saGYMhApaH8",
-     "id": "yt-saGYMhApaH8",
-     "kind": "video",
-     "title": "Me Porto Bonito",
-     "rawTitle": "Bad Bunny ft. Chencho Corleone - Me Porto Bonito (Video Oficial) | Un Verano Sin Ti",
-     "artist": "Bad Bunny",
-     "album": "Ritmo",
-     "genre": "Reggaetón",
-     "moods": [],
-     "dur": 192,
-     "views": 1216000000,
-     "thumb": "https://i.ytimg.com/vi/saGYMhApaH8/hqdefault.jpg",
-     "external": true,
-     "rank": 15
+     "rank": 10
     },
     {
      "yt": "Cr8K88UcO0s",
@@ -2720,39 +2645,7 @@
      "views": 1145000000,
      "thumb": "https://i.ytimg.com/vi/Cr8K88UcO0s/hqdefault.jpg",
      "external": true,
-     "rank": 16
-    },
-    {
-     "yt": "Dsp_8Lm1eSk",
-     "id": "yt-Dsp_8Lm1eSk",
-     "kind": "video",
-     "title": "La Tortura ft. Alejandro Sanz",
-     "rawTitle": "Shakira - La Tortura (Official HD Video) ft. Alejandro Sanz",
-     "artist": "Shakira",
-     "album": "Ritmo",
-     "genre": "Latino",
-     "moods": [],
-     "dur": 225,
-     "views": 999000000,
-     "thumb": "https://i.ytimg.com/vi/Dsp_8Lm1eSk/hqdefault.jpg",
-     "external": true,
-     "rank": 17
-    },
-    {
-     "yt": "sDKnKzYyx5c",
-     "id": "yt-sDKnKzYyx5c",
-     "kind": "video",
-     "title": "Créeme",
-     "rawTitle": "KAROL G, Maluma - Créeme (Official Video)",
-     "artist": "KAROL G",
-     "album": "Ritmo",
-     "genre": "Reggaetón",
-     "moods": [],
-     "dur": 245,
-     "views": 993000000,
-     "thumb": "https://i.ytimg.com/vi/sDKnKzYyx5c/hqdefault.jpg",
-     "external": true,
-     "rank": 18
+     "rank": 11
     },
     {
      "yt": "vMLk_T0PPbk",
@@ -2768,7 +2661,23 @@
      "views": 970000000,
      "thumb": "https://i.ytimg.com/vi/vMLk_T0PPbk/hqdefault.jpg",
      "external": true,
-     "rank": 19
+     "rank": 12
+    },
+    {
+     "yt": "_6HpI5i84w8",
+     "id": "yt-_6HpI5i84w8",
+     "kind": "video",
+     "title": "EL BARCO",
+     "rawTitle": "KAROL G - EL BARCO",
+     "artist": "KAROL G",
+     "album": "Ritmo",
+     "genre": "Reggaetón",
+     "moods": [],
+     "dur": 204,
+     "views": 907000000,
+     "thumb": "https://i.ytimg.com/vi/_6HpI5i84w8/hqdefault.jpg",
+     "external": true,
+     "rank": 13
     },
     {
      "yt": "RljdPIfnp0U",
@@ -2784,55 +2693,7 @@
      "views": 894000000,
      "thumb": "https://i.ytimg.com/vi/RljdPIfnp0U/hqdefault.jpg",
      "external": true,
-     "rank": 20
-    },
-    {
-     "yt": "p38WgakuYDo",
-     "id": "yt-p38WgakuYDo",
-     "kind": "video",
-     "title": "Moscow Mule",
-     "rawTitle": "Bad Bunny - Moscow Mule (Video Oficial) | Un Verano Sin Ti",
-     "artist": "Bad Bunny",
-     "album": "Ritmo",
-     "genre": "Reggaetón",
-     "moods": [],
-     "dur": 253,
-     "views": 873000000,
-     "thumb": "https://i.ytimg.com/vi/p38WgakuYDo/hqdefault.jpg",
-     "external": true,
-     "rank": 21
-    },
-    {
-     "yt": "4I25nV9hXGA",
-     "id": "yt-4I25nV9hXGA",
-     "kind": "video",
-     "title": "Te Felicito",
-     "rawTitle": "Shakira, Rauw Alejandro - Te Felicito (Official Video)",
-     "artist": "Shakira",
-     "album": "Ritmo",
-     "genre": "Latino",
-     "moods": [],
-     "dur": 196,
-     "views": 702000000,
-     "thumb": "https://i.ytimg.com/vi/4I25nV9hXGA/hqdefault.jpg",
-     "external": true,
-     "rank": 22
-    },
-    {
-     "yt": "WHejvUhX6rk",
-     "id": "yt-WHejvUhX6rk",
-     "kind": "video",
-     "title": "Yandel, Feid",
-     "rawTitle": "Yandel, Feid  - Yandel 150 (Video Oficial)",
-     "artist": "Yandel",
-     "album": "Ritmo",
-     "genre": "Reggaetón",
-     "moods": [],
-     "dur": 219,
-     "views": 674000000,
-     "thumb": "https://i.ytimg.com/vi/WHejvUhX6rk/hqdefault.jpg",
-     "external": true,
-     "rank": 23
+     "rank": 14
     },
     {
      "yt": "a1Femq4NPxs",
@@ -2848,23 +2709,7 @@
      "views": 594000000,
      "thumb": "https://i.ytimg.com/vi/a1Femq4NPxs/hqdefault.jpg",
      "external": true,
-     "rank": 24
-    },
-    {
-     "yt": "jRxDUsGmwuc",
-     "id": "yt-jRxDUsGmwuc",
-     "kind": "video",
-     "title": "Feliz Cumpleaños Ferxxo",
-     "rawTitle": "Feid - Feliz Cumpleaños Ferxxo (Official Video)",
-     "artist": "Feid",
-     "album": "Ritmo",
-     "genre": "Reggaetón",
-     "moods": [],
-     "dur": 155,
-     "views": 580000000,
-     "thumb": "https://i.ytimg.com/vi/jRxDUsGmwuc/hqdefault.jpg",
-     "external": true,
-     "rank": 25
+     "rank": 15
     },
     {
      "yt": "oD5f55ohsc4",
@@ -2880,7 +2725,7 @@
      "views": 571000000,
      "thumb": "https://i.ytimg.com/vi/oD5f55ohsc4/hqdefault.jpg",
      "external": true,
-     "rank": 26
+     "rank": 16
     },
     {
      "yt": "PWmJhh_qTSY",
@@ -2896,7 +2741,23 @@
      "views": 512000000,
      "thumb": "https://i.ytimg.com/vi/PWmJhh_qTSY/hqdefault.jpg",
      "external": true,
-     "rank": 27
+     "rank": 17
+    },
+    {
+     "yt": "Kw3935PH01E",
+     "id": "yt-Kw3935PH01E",
+     "kind": "video",
+     "title": "Zoo (From \"Zootopia 2\")",
+     "rawTitle": "Shakira - Zoo (From \"Zootopia 2\") Official Music Video",
+     "artist": "DisneyMusicVEVO",
+     "album": "Ritmo",
+     "genre": "Latino",
+     "moods": [],
+     "dur": 198,
+     "views": 491000000,
+     "thumb": "https://i.ytimg.com/vi/Kw3935PH01E/hqdefault.jpg",
+     "external": true,
+     "rank": 18
     },
     {
      "yt": "hoQmSA6MRAk",
@@ -2912,7 +2773,7 @@
      "views": 467000000,
      "thumb": "https://i.ytimg.com/vi/hoQmSA6MRAk/hqdefault.jpg",
      "external": true,
-     "rank": 28
+     "rank": 19
     },
     {
      "yt": "Q527XDLEpfU",
@@ -2928,7 +2789,7 @@
      "views": 438000000,
      "thumb": "https://i.ytimg.com/vi/Q527XDLEpfU/hqdefault.jpg",
      "external": true,
-     "rank": 29
+     "rank": 20
     },
     {
      "yt": "TiebZllW8As",
@@ -2944,7 +2805,39 @@
      "views": 429000000,
      "thumb": "https://i.ytimg.com/vi/TiebZllW8As/hqdefault.jpg",
      "external": true,
-     "rank": 30
+     "rank": 21
+    },
+    {
+     "yt": "B3gbisdtJnA",
+     "id": "yt-B3gbisdtJnA",
+     "kind": "video",
+     "title": "Ciega, Sordomuda",
+     "rawTitle": "Shakira - Ciega, Sordomuda (Official HD Video)",
+     "artist": "Shakira",
+     "album": "Ritmo",
+     "genre": "Latino",
+     "moods": [],
+     "dur": 267,
+     "views": 416000000,
+     "thumb": "https://i.ytimg.com/vi/B3gbisdtJnA/hqdefault.jpg",
+     "external": true,
+     "rank": 22
+    },
+    {
+     "yt": "5r5UePOgMQU",
+     "id": "yt-5r5UePOgMQU",
+     "kind": "video",
+     "title": "KAROL G, Feid, DFZM ft. Ovy On The Drums, J Balvin, Maluma, Ryan Castro, Blessd - +57",
+     "rawTitle": "KAROL G, Feid, DFZM ft. Ovy On The Drums, J Balvin, Maluma, Ryan Castro, Blessd - +57",
+     "artist": "KAROL G",
+     "album": "Ritmo",
+     "genre": "Reggaetón",
+     "moods": [],
+     "dur": 302,
+     "views": 414000000,
+     "thumb": "https://i.ytimg.com/vi/5r5UePOgMQU/hqdefault.jpg",
+     "external": true,
+     "rank": 23
     },
     {
      "yt": "oBofuVYDoG4",
@@ -2960,39 +2853,55 @@
      "views": 391000000,
      "thumb": "https://i.ytimg.com/vi/oBofuVYDoG4/hqdefault.jpg",
      "external": true,
-     "rank": 31
+     "rank": 24
     },
     {
-     "yt": "C7ssrLSheg4",
-     "id": "yt-C7ssrLSheg4",
+     "yt": "GKlpL4FhzUs",
+     "id": "yt-GKlpL4FhzUs",
      "kind": "video",
-     "title": "Loba",
-     "rawTitle": "Shakira - Loba (Official HD Video)",
+     "title": "Las de la Intuición",
+     "rawTitle": "Shakira - Las de la Intuición (Official HD Video)",
      "artist": "Shakira",
      "album": "Ritmo",
      "genre": "Latino",
      "moods": [],
-     "dur": 230,
-     "views": 365000000,
-     "thumb": "https://i.ytimg.com/vi/C7ssrLSheg4/hqdefault.jpg",
+     "dur": 218,
+     "views": 390000000,
+     "thumb": "https://i.ytimg.com/vi/GKlpL4FhzUs/hqdefault.jpg",
      "external": true,
-     "rank": 32
+     "rank": 25
     },
     {
-     "yt": "qIOYw9Yx0N8",
-     "id": "yt-qIOYw9Yx0N8",
+     "yt": "Hp__tcvnEnk",
+     "id": "yt-Hp__tcvnEnk",
      "kind": "video",
-     "title": "Ferxxo 100",
-     "rawTitle": "Feid - Ferxxo 100 (Official Video)",
+     "title": "Porfa",
+     "rawTitle": "Feid, Justin Quiles - Porfa (Video Oficial)",
      "artist": "Feid",
      "album": "Ritmo",
      "genre": "Reggaetón",
      "moods": [],
-     "dur": 168,
-     "views": 329000000,
-     "thumb": "https://i.ytimg.com/vi/qIOYw9Yx0N8/hqdefault.jpg",
+     "dur": 233,
+     "views": 309000000,
+     "thumb": "https://i.ytimg.com/vi/Hp__tcvnEnk/hqdefault.jpg",
      "external": true,
-     "rank": 33
+     "rank": 26
+    },
+    {
+     "yt": "bef8QLNHubw",
+     "id": "yt-bef8QLNHubw",
+     "kind": "video",
+     "title": "WHERE SHE GOES",
+     "rawTitle": "Bad Bunny - WHERE SHE GOES (Video Oficial)",
+     "artist": "Bad Bunny",
+     "album": "Ritmo",
+     "genre": "Reggaetón",
+     "moods": [],
+     "dur": 272,
+     "views": 299000000,
+     "thumb": "https://i.ytimg.com/vi/bef8QLNHubw/hqdefault.jpg",
+     "external": true,
+     "rank": 27
     },
     {
      "yt": "sTfHzp8WP24",
@@ -3008,7 +2917,7 @@
      "views": 287000000,
      "thumb": "https://i.ytimg.com/vi/sTfHzp8WP24/hqdefault.jpg",
      "external": true,
-     "rank": 34
+     "rank": 28
     },
     {
      "yt": "ROgcM9-N9jM",
@@ -3024,7 +2933,7 @@
      "views": 268000000,
      "thumb": "https://i.ytimg.com/vi/ROgcM9-N9jM/hqdefault.jpg",
      "external": true,
-     "rank": 35
+     "rank": 29
     },
     {
      "yt": "1NPa3qotT4c",
@@ -3037,10 +2946,10 @@
      "genre": "Reggaetón",
      "moods": [],
      "dur": 210,
-     "views": 265000000,
+     "views": 266000000,
      "thumb": "https://i.ytimg.com/vi/1NPa3qotT4c/hqdefault.jpg",
      "external": true,
-     "rank": 36
+     "rank": 30
     },
     {
      "yt": "4X4uckVyk9o",
@@ -3056,7 +2965,7 @@
      "views": 252000000,
      "thumb": "https://i.ytimg.com/vi/4X4uckVyk9o/hqdefault.jpg",
      "external": true,
-     "rank": 37
+     "rank": 31
     },
     {
      "yt": "7oTlx5YC2P4",
@@ -3072,7 +2981,7 @@
      "views": 229000000,
      "thumb": "https://i.ytimg.com/vi/7oTlx5YC2P4/hqdefault.jpg",
      "external": true,
-     "rank": 38
+     "rank": 32
     },
     {
      "yt": "fRIhCiUVaKs",
@@ -3088,7 +2997,7 @@
      "views": 202000000,
      "thumb": "https://i.ytimg.com/vi/fRIhCiUVaKs/hqdefault.jpg",
      "external": true,
-     "rank": 39
+     "rank": 33
     },
     {
      "yt": "KU5V5WZVcVE",
@@ -3104,7 +3013,7 @@
      "views": 183000000,
      "thumb": "https://i.ytimg.com/vi/KU5V5WZVcVE/hqdefault.jpg",
      "external": true,
-     "rank": 40
+     "rank": 34
     },
     {
      "yt": "G6FuWd4wNd8",
@@ -3120,7 +3029,7 @@
      "views": 168000000,
      "thumb": "https://i.ytimg.com/vi/G6FuWd4wNd8/hqdefault.jpg",
      "external": true,
-     "rank": 41
+     "rank": 35
     },
     {
      "yt": "xCkf2L7gFnI",
@@ -3138,7 +3047,23 @@
      "external": true,
      "decade": null,
      "_score": 91,
-     "rank": 42
+     "rank": 36
+    },
+    {
+     "yt": "c5wXFxiLabI",
+     "id": "yt-c5wXFxiLabI",
+     "kind": "video",
+     "title": "NO ME QUIERO CASAR",
+     "rawTitle": "BAD BUNNY - NO ME QUIERO CASAR (Visualizer) | nadie sabe lo que va a pasar mañana",
+     "artist": "Bad Bunny",
+     "album": "Ritmo",
+     "genre": "Reggaetón",
+     "moods": [],
+     "dur": 226,
+     "views": 154000000,
+     "thumb": "https://i.ytimg.com/vi/c5wXFxiLabI/hqdefault.jpg",
+     "external": true,
+     "rank": 37
     },
     {
      "yt": "6vPhcRew8hA",
@@ -3154,7 +3079,7 @@
      "views": 147000000,
      "thumb": "https://i.ytimg.com/vi/6vPhcRew8hA/hqdefault.jpg",
      "external": true,
-     "rank": 43
+     "rank": 38
     },
     {
      "yt": "ww7UQTDsPEc",
@@ -3170,39 +3095,23 @@
      "views": 146000000,
      "thumb": "https://i.ytimg.com/vi/ww7UQTDsPEc/hqdefault.jpg",
      "external": true,
-     "rank": 44
+     "rank": 39
     },
     {
-     "yt": "BgMU9Vuj17Y",
-     "id": "yt-BgMU9Vuj17Y",
+     "yt": "_oTx6K_F-D4",
+     "id": "yt-_oTx6K_F-D4",
      "kind": "video",
-     "title": "LATINA FOREVA",
-     "rawTitle": "KAROL G - LATINA FOREVA (Official Video)",
+     "title": "Con quién andará?",
+     "rawTitle": "KAROL G - Con quién andará? (Visualizer)",
      "artist": "KAROL G",
      "album": "Ritmo",
      "genre": "Reggaetón",
      "moods": [],
-     "dur": 174,
-     "views": 126000000,
-     "thumb": "https://i.ytimg.com/vi/BgMU9Vuj17Y/hqdefault.jpg",
+     "dur": 182,
+     "views": 32000000,
+     "thumb": "https://i.ytimg.com/vi/_oTx6K_F-D4/hqdefault.jpg",
      "external": true,
-     "rank": 45
-    },
-    {
-     "yt": "plqNDl7hkEo",
-     "id": "yt-plqNDl7hkEo",
-     "kind": "video",
-     "title": "Shakira le canta a Piqué y Clara Chía",
-     "rawTitle": "Shakira le canta a Piqué y Clara Chía",
-     "artist": "Caribe Empresarial",
-     "album": "Ritmo",
-     "genre": "Latino",
-     "moods": [],
-     "dur": 218,
-     "views": 57000000,
-     "thumb": "https://i.ytimg.com/vi/plqNDl7hkEo/hqdefault.jpg",
-     "external": true,
-     "rank": 46
+     "rank": 40
     },
     {
      "yt": "2-NkuLjtGNY",
@@ -3218,7 +3127,7 @@
      "views": 32000000,
      "thumb": "https://i.ytimg.com/vi/2-NkuLjtGNY/hqdefault.jpg",
      "external": true,
-     "rank": 47
+     "rank": 41
     },
     {
      "yt": "pIu-Rr9cN7I",
@@ -3234,7 +3143,7 @@
      "views": 26000000,
      "thumb": "https://i.ytimg.com/vi/pIu-Rr9cN7I/hqdefault.jpg",
      "external": true,
-     "rank": 48
+     "rank": 42
     },
     {
      "yt": "g_SiVdfcq_c",
@@ -3254,7 +3163,7 @@
      "external": true,
      "decade": null,
      "_score": 92,
-     "rank": 49
+     "rank": 43
     },
     {
      "yt": "Upwv_9hJbAs",
@@ -3275,6 +3184,111 @@
      "external": true,
      "decade": null,
      "_score": 92,
+     "rank": 44
+    },
+    {
+     "yt": "La4g9CSXvus",
+     "id": "yt-La4g9CSXvus",
+     "kind": "video",
+     "title": "Feid, El Americano 4KT, Pirlo - PARADIXE",
+     "rawTitle": "Feid, El Americano 4KT, Pirlo - PARADIXE",
+     "artist": "Feid",
+     "album": "Ritmo",
+     "genre": "Reggaetón",
+     "moods": [],
+     "dur": 346,
+     "views": 22000000,
+     "thumb": "https://i.ytimg.com/vi/La4g9CSXvus/hqdefault.jpg",
+     "external": true,
+     "rank": 45
+    },
+    {
+     "yt": "g43iQRbHUDE",
+     "id": "yt-g43iQRbHUDE",
+     "kind": "video",
+     "title": "Alguien que te amaba",
+     "rawTitle": "KAROL G - Alguien que te amaba (Visualizer)",
+     "artist": "KAROL G",
+     "album": "Ritmo",
+     "genre": "Reggaetón",
+     "moods": [],
+     "dur": 195,
+     "views": 20000000,
+     "thumb": "https://i.ytimg.com/vi/g43iQRbHUDE/hqdefault.jpg",
+     "external": true,
+     "rank": 46
+    },
+    {
+     "yt": "2brTzJXlrdw",
+     "id": "yt-2brTzJXlrdw",
+     "kind": "video",
+     "title": "50 MIL PIEX",
+     "rawTitle": "Feid, Granuja - 50 MIL PIEX (Visualizer)",
+     "artist": "Feid",
+     "album": "Ritmo",
+     "genre": "Reggaetón",
+     "moods": [],
+     "dur": 248,
+     "views": 20000000,
+     "thumb": "https://i.ytimg.com/vi/2brTzJXlrdw/hqdefault.jpg",
+     "external": true,
+     "rank": 47
+    },
+    {
+     "yt": "_klBsWm9Uq4",
+     "id": "yt-_klBsWm9Uq4",
+     "kind": "video",
+     "title": "MENTIRA",
+     "rawTitle": "Ryan Castro, Feid - MENTIRA (Video Oficial)",
+     "artist": "Ryan Castro",
+     "album": "Ritmo",
+     "genre": "Reggaetón",
+     "moods": [
+      "Fiesta latina",
+      "Fiesta"
+     ],
+     "dur": 162,
+     "views": 17000000,
+     "thumb": "https://i.ytimg.com/vi/_klBsWm9Uq4/hqdefault.jpg",
+     "external": true,
+     "decade": null,
+     "_score": 92,
+     "rank": 48
+    },
+    {
+     "yt": "ezDYC4N40Wk",
+     "id": "yt-ezDYC4N40Wk",
+     "kind": "video",
+     "title": "Feid, El Americano 4KT, Pirlo - PARADIXE",
+     "rawTitle": "Feid, El Americano 4KT, Pirlo - PARADIXE (Visualizer)",
+     "artist": "Feid y 2 más",
+     "album": "Ritmo",
+     "genre": "Reggaetón",
+     "moods": [],
+     "dur": 343,
+     "views": 17000000,
+     "thumb": "https://i.ytimg.com/vi/ezDYC4N40Wk/hqdefault.jpg",
+     "external": true,
+     "rank": 49
+    },
+    {
+     "yt": "Thmaw81b4C0",
+     "id": "yt-Thmaw81b4C0",
+     "kind": "video",
+     "title": "FÁCIL 🎓 (Prod. By Dj Honda ❌ Roberto Ferrante) #Reparto",
+     "rawTitle": "BEBESHITO - FÁCIL 🎓 (Prod. By Dj Honda ❌ Roberto Ferrante) [Official Video by La Formula] #Reparto",
+     "artist": "Planet Records Cuba / Miami y Bebeshito",
+     "album": "Ritmo",
+     "genre": "Latino",
+     "moods": [
+      "Fiesta"
+     ],
+     "dur": 176,
+     "views": 9700000,
+     "thumb": "https://i.ytimg.com/vi/Thmaw81b4C0/hqdefault.jpg",
+     "external": true,
+     "decade": null,
+     "_score": 83,
      "rank": 50
     }
    ]
@@ -3350,6 +3364,24 @@
      "rank": 4
     },
     {
+     "yt": "foE1mO2yM04",
+     "id": "yt-foE1mO2yM04",
+     "kind": "video",
+     "title": "I Took A Pill In Ibiza (Seeb Remix) (Explicit)",
+     "rawTitle": "Mike Posner - I Took A Pill In Ibiza (Seeb Remix) (Explicit)",
+     "artist": "Mike Posner",
+     "album": "Ritmo",
+     "genre": "Pop",
+     "moods": [],
+     "dur": 237,
+     "views": 1824000000,
+     "thumb": "https://i.ytimg.com/vi/foE1mO2yM04/hqdefault.jpg",
+     "external": true,
+     "decade": null,
+     "_score": 95,
+     "rank": 5
+    },
+    {
      "yt": "ebXbLfLACGM",
      "id": "yt-ebXbLfLACGM",
      "kind": "video",
@@ -3363,7 +3395,23 @@
      "views": 1816000000,
      "thumb": "https://i.ytimg.com/vi/ebXbLfLACGM/hqdefault.jpg",
      "external": true,
-     "rank": 5
+     "rank": 6
+    },
+    {
+     "yt": "EgqUJOudrcM",
+     "id": "yt-EgqUJOudrcM",
+     "kind": "video",
+     "title": "How Deep Is Your Love",
+     "rawTitle": "Calvin Harris & Disciples - How Deep Is Your Love",
+     "artist": "Calvin Harris",
+     "album": "Ritmo",
+     "genre": "Electrónica",
+     "moods": [],
+     "dur": 261,
+     "views": 1729000000,
+     "thumb": "https://i.ytimg.com/vi/EgqUJOudrcM/hqdefault.jpg",
+     "external": true,
+     "rank": 7
     },
     {
      "yt": "cHHLHGNpCSA",
@@ -3379,7 +3427,7 @@
      "views": 1390000000,
      "thumb": "https://i.ytimg.com/vi/cHHLHGNpCSA/hqdefault.jpg",
      "external": true,
-     "rank": 6
+     "rank": 8
     },
     {
      "yt": "5dbEhBKGOtY",
@@ -3395,7 +3443,7 @@
      "views": 1280000000,
      "thumb": "https://i.ytimg.com/vi/5dbEhBKGOtY/hqdefault.jpg",
      "external": true,
-     "rank": 7
+     "rank": 9
     },
     {
      "yt": "oC-GflRB0y4",
@@ -3411,7 +3459,7 @@
      "views": 1204000000,
      "thumb": "https://i.ytimg.com/vi/oC-GflRB0y4/hqdefault.jpg",
      "external": true,
-     "rank": 8
+     "rank": 10
     },
     {
      "yt": "9Sc-ir2UwGU",
@@ -3427,7 +3475,7 @@
      "views": 1008000000,
      "thumb": "https://i.ytimg.com/vi/9Sc-ir2UwGU/hqdefault.jpg",
      "external": true,
-     "rank": 9
+     "rank": 11
     },
     {
      "yt": "UtF6Jej8yb4",
@@ -3443,7 +3491,7 @@
      "views": 1005000000,
      "thumb": "https://i.ytimg.com/vi/UtF6Jej8yb4/hqdefault.jpg",
      "external": true,
-     "rank": 10
+     "rank": 12
     },
     {
      "yt": "RnBT9uUYb1w",
@@ -3459,7 +3507,7 @@
      "views": 958000000,
      "thumb": "https://i.ytimg.com/vi/RnBT9uUYb1w/hqdefault.jpg",
      "external": true,
-     "rank": 11
+     "rank": 13
     },
     {
      "yt": "6ACl8s_tBzE",
@@ -3475,7 +3523,23 @@
      "views": 939000000,
      "thumb": "https://i.ytimg.com/vi/6ACl8s_tBzE/hqdefault.jpg",
      "external": true,
-     "rank": 12
+     "rank": 14
+    },
+    {
+     "yt": "J9NQFACZYEU",
+     "id": "yt-J9NQFACZYEU",
+     "kind": "video",
+     "title": "Outside ft. Ellie Goulding",
+     "rawTitle": "Calvin Harris - Outside (Official Video) ft. Ellie Goulding",
+     "artist": "Calvin Harris",
+     "album": "Ritmo",
+     "genre": "Electrónica",
+     "moods": [],
+     "dur": 226,
+     "views": 884000000,
+     "thumb": "https://i.ytimg.com/vi/J9NQFACZYEU/hqdefault.jpg",
+     "external": true,
+     "rank": 15
     },
     {
      "yt": "e2vBLd5Egnk",
@@ -3491,7 +3555,7 @@
      "views": 815000000,
      "thumb": "https://i.ytimg.com/vi/e2vBLd5Egnk/hqdefault.jpg",
      "external": true,
-     "rank": 13
+     "rank": 16
     },
     {
      "yt": "NUVCQXMUVnI",
@@ -3507,7 +3571,7 @@
      "views": 801000000,
      "thumb": "https://i.ytimg.com/vi/NUVCQXMUVnI/hqdefault.jpg",
      "external": true,
-     "rank": 14
+     "rank": 17
     },
     {
      "yt": "_ovdm2yX4MA",
@@ -3523,23 +3587,7 @@
      "views": 794000000,
      "thumb": "https://i.ytimg.com/vi/_ovdm2yX4MA/hqdefault.jpg",
      "external": true,
-     "rank": 15
-    },
-    {
-     "yt": "9vMh9f41pqE",
-     "id": "yt-9vMh9f41pqE",
-     "kind": "video",
-     "title": "Tremor",
-     "rawTitle": "Dimitri Vegas, Martin Garrix, Like Mike - Tremor (Official Music Video)",
-     "artist": "Spinnin' Records",
-     "album": "Ritmo",
-     "genre": "Pop",
-     "moods": [],
-     "dur": 193,
-     "views": 694000000,
-     "thumb": "https://i.ytimg.com/vi/9vMh9f41pqE/hqdefault.jpg",
-     "external": true,
-     "rank": 16
+     "rank": 18
     },
     {
      "yt": "D5drYkLiLI8",
@@ -3555,7 +3603,7 @@
      "views": 670000000,
      "thumb": "https://i.ytimg.com/vi/D5drYkLiLI8/hqdefault.jpg",
      "external": true,
-     "rank": 17
+     "rank": 19
     },
     {
      "yt": "3x2ABSAMVno",
@@ -3570,38 +3618,6 @@
      "dur": 193,
      "views": 638000000,
      "thumb": "https://i.ytimg.com/vi/3x2ABSAMVno/hqdefault.jpg",
-     "external": true,
-     "rank": 18
-    },
-    {
-     "yt": "b4Bj7Zb-YD4",
-     "id": "yt-b4Bj7Zb-YD4",
-     "kind": "video",
-     "title": "My Way",
-     "rawTitle": "Calvin Harris - My Way (Official Video)",
-     "artist": "Calvin Harris",
-     "album": "Ritmo",
-     "genre": "Electrónica",
-     "moods": [],
-     "dur": 245,
-     "views": 581000000,
-     "thumb": "https://i.ytimg.com/vi/b4Bj7Zb-YD4/hqdefault.jpg",
-     "external": true,
-     "rank": 19
-    },
-    {
-     "yt": "PVzljDmoPVs",
-     "id": "yt-PVzljDmoPVs",
-     "kind": "video",
-     "title": "She Wolf (Falling To Pieces) ft. Sia",
-     "rawTitle": "David Guetta - She Wolf (Falling To Pieces) ft. Sia (Official Video)",
-     "artist": "David Guetta",
-     "album": "Ritmo",
-     "genre": "Electrónica",
-     "moods": [],
-     "dur": 238,
-     "views": 571000000,
-     "thumb": "https://i.ytimg.com/vi/PVzljDmoPVs/hqdefault.jpg",
      "external": true,
      "rank": 20
     },
@@ -3718,36 +3734,20 @@
      "rank": 27
     },
     {
-     "yt": "yZqmarGShxg",
-     "id": "yt-yZqmarGShxg",
+     "yt": "o7iL2KzDh38",
+     "id": "yt-o7iL2KzDh38",
      "kind": "video",
-     "title": "Under Control ft. Hurts",
-     "rawTitle": "Calvin Harris & Alesso - Under Control (Official Video) ft. Hurts",
-     "artist": "Calvin Harris",
+     "title": "So Far Away feat. Jamie Scott & Romy Dya",
+     "rawTitle": "Martin Garrix & David Guetta - So Far Away (Official Video) feat. Jamie Scott & Romy Dya",
+     "artist": "Martin Garrix",
      "album": "Ritmo",
      "genre": "Electrónica",
      "moods": [],
-     "dur": 211,
-     "views": 326000000,
-     "thumb": "https://i.ytimg.com/vi/yZqmarGShxg/hqdefault.jpg",
+     "dur": 184,
+     "views": 312000000,
+     "thumb": "https://i.ytimg.com/vi/o7iL2KzDh38/hqdefault.jpg",
      "external": true,
      "rank": 28
-    },
-    {
-     "yt": "zudbz4hOcbc",
-     "id": "yt-zudbz4hOcbc",
-     "kind": "video",
-     "title": "When Love Takes Over",
-     "rawTitle": "David Guetta Feat. Kelly Rowland - When Love Takes Over (Official Video)",
-     "artist": "David Guetta",
-     "album": "Ritmo",
-     "genre": "Electrónica",
-     "moods": [],
-     "dur": 193,
-     "views": 309000000,
-     "thumb": "https://i.ytimg.com/vi/zudbz4hOcbc/hqdefault.jpg",
-     "external": true,
-     "rank": 29
     },
     {
      "yt": "zaIsVnmwdqg",
@@ -3763,7 +3763,7 @@
      "views": 284000000,
      "thumb": "https://i.ytimg.com/vi/zaIsVnmwdqg/hqdefault.jpg",
      "external": true,
-     "rank": 30
+     "rank": 29
     },
     {
      "yt": "Lpjcm1F8tY8",
@@ -3779,7 +3779,7 @@
      "views": 283000000,
      "thumb": "https://i.ytimg.com/vi/Lpjcm1F8tY8/hqdefault.jpg",
      "external": true,
-     "rank": 31
+     "rank": 30
     },
     {
      "yt": "Zv1QV6lrc_Y",
@@ -3795,7 +3795,7 @@
      "views": 243000000,
      "thumb": "https://i.ytimg.com/vi/Zv1QV6lrc_Y/hqdefault.jpg",
      "external": true,
-     "rank": 32
+     "rank": 31
     },
     {
      "yt": "JR49dyo-y0E",
@@ -3811,7 +3811,7 @@
      "views": 203000000,
      "thumb": "https://i.ytimg.com/vi/JR49dyo-y0E/hqdefault.jpg",
      "external": true,
-     "rank": 33
+     "rank": 32
     },
     {
      "yt": "AewNd29wRUM",
@@ -3827,7 +3827,7 @@
      "views": 201000000,
      "thumb": "https://i.ytimg.com/vi/AewNd29wRUM/hqdefault.jpg",
      "external": true,
-     "rank": 34
+     "rank": 33
     },
     {
      "yt": "cl3b7dDBLpo",
@@ -3843,39 +3843,23 @@
      "views": 162000000,
      "thumb": "https://i.ytimg.com/vi/cl3b7dDBLpo/hqdefault.jpg",
      "external": true,
+     "rank": 34
+    },
+    {
+     "yt": "KxnpFKZowcs",
+     "id": "yt-KxnpFKZowcs",
+     "kind": "video",
+     "title": "Titanium ft. Sia",
+     "rawTitle": "David Guetta - Titanium (Lyrics) ft. Sia",
+     "artist": "7clouds",
+     "album": "Ritmo",
+     "genre": "Pop",
+     "moods": [],
+     "dur": 236,
+     "views": 124000000,
+     "thumb": "https://i.ytimg.com/vi/KxnpFKZowcs/hqdefault.jpg",
+     "external": true,
      "rank": 35
-    },
-    {
-     "yt": "OlH1RCs96JA",
-     "id": "yt-OlH1RCs96JA",
-     "kind": "video",
-     "title": "First Time",
-     "rawTitle": "Kygo & Ellie Goulding - First Time (Official Video)",
-     "artist": "Kygo",
-     "album": "Ritmo",
-     "genre": "Pop",
-     "moods": [],
-     "dur": 195,
-     "views": 134000000,
-     "thumb": "https://i.ytimg.com/vi/OlH1RCs96JA/hqdefault.jpg",
-     "external": true,
-     "rank": 36
-    },
-    {
-     "yt": "FRjOSmc01-M",
-     "id": "yt-FRjOSmc01-M",
-     "kind": "video",
-     "title": "Remind Me to Forget",
-     "rawTitle": "Kygo, Miguel - Remind Me to Forget (Official Video)",
-     "artist": "Kygo",
-     "album": "Ritmo",
-     "genre": "Pop",
-     "moods": [],
-     "dur": 227,
-     "views": 131000000,
-     "thumb": "https://i.ytimg.com/vi/FRjOSmc01-M/hqdefault.jpg",
-     "external": true,
-     "rank": 37
     },
     {
      "yt": "3Qq7kNjg-KY",
@@ -3893,23 +3877,23 @@
      "external": true,
      "decade": null,
      "_score": 96,
-     "rank": 38
+     "rank": 36
     },
     {
-     "yt": "H78YW7ycuwI",
-     "id": "yt-H78YW7ycuwI",
+     "yt": "H0NFTIhxOpc",
+     "id": "yt-H0NFTIhxOpc",
      "kind": "video",
-     "title": "The Nights \"my father told me\"",
-     "rawTitle": "Avicii - The Nights (Lyrics) \"my father told me\"",
-     "artist": "Unique Sound",
+     "title": "Freeze",
+     "rawTitle": "Kygo - Freeze (Official Video)",
+     "artist": "Kygo",
      "album": "Ritmo",
      "genre": "Pop",
      "moods": [],
-     "dur": 174,
-     "views": 87000000,
-     "thumb": "https://i.ytimg.com/vi/H78YW7ycuwI/hqdefault.jpg",
+     "dur": 489,
+     "views": 93000000,
+     "thumb": "https://i.ytimg.com/vi/H0NFTIhxOpc/hqdefault.jpg",
      "external": true,
-     "rank": 39
+     "rank": 37
     },
     {
      "yt": "fTYhYsG9e20",
@@ -3925,7 +3909,7 @@
      "views": 58000000,
      "thumb": "https://i.ytimg.com/vi/fTYhYsG9e20/hqdefault.jpg",
      "external": true,
-     "rank": 40
+     "rank": 38
     },
     {
      "yt": "QzakjlbO2Lc",
@@ -3941,7 +3925,7 @@
      "views": 41000000,
      "thumb": "https://i.ytimg.com/vi/QzakjlbO2Lc/hqdefault.jpg",
      "external": true,
-     "rank": 41
+     "rank": 39
     },
     {
      "yt": "-UT9Bt-X9vk",
@@ -3957,39 +3941,7 @@
      "views": 38000000,
      "thumb": "https://i.ytimg.com/vi/-UT9Bt-X9vk/hqdefault.jpg",
      "external": true,
-     "rank": 42
-    },
-    {
-     "yt": "OTMQJ656r-M",
-     "id": "yt-OTMQJ656r-M",
-     "kind": "video",
-     "title": "Angels For Each Other",
-     "rawTitle": "Martin Garrix & Arijit Singh - Angels For Each Other (Official Video)",
-     "artist": "Martin Garrix",
-     "album": "Ritmo",
-     "genre": "Electrónica",
-     "moods": [],
-     "dur": 230,
-     "views": 28000000,
-     "thumb": "https://i.ytimg.com/vi/OTMQJ656r-M/hqdefault.jpg",
-     "external": true,
-     "rank": 43
-    },
-    {
-     "yt": "PPL1_ZeOLVA",
-     "id": "yt-PPL1_ZeOLVA",
-     "kind": "video",
-     "title": "Wake Me Up (Traducida al Español)",
-     "rawTitle": "Avicii - Wake Me Up (Traducida al Español)",
-     "artist": "Felix Y. Santamaria",
-     "album": "Ritmo",
-     "genre": "Pop",
-     "moods": [],
-     "dur": 252,
-     "views": 21000000,
-     "thumb": "https://i.ytimg.com/vi/PPL1_ZeOLVA/hqdefault.jpg",
-     "external": true,
-     "rank": 44
+     "rank": 40
     },
     {
      "yt": "dz57BR58wiY",
@@ -4005,7 +3957,7 @@
      "views": 20000000,
      "thumb": "https://i.ytimg.com/vi/dz57BR58wiY/hqdefault.jpg",
      "external": true,
-     "rank": 45
+     "rank": 41
     },
     {
      "yt": "_okjhzBpdU0",
@@ -4021,7 +3973,23 @@
      "views": 20000000,
      "thumb": "https://i.ytimg.com/vi/_okjhzBpdU0/hqdefault.jpg",
      "external": true,
-     "rank": 46
+     "rank": 42
+    },
+    {
+     "yt": "gf9BNJufcmU",
+     "id": "yt-gf9BNJufcmU",
+     "kind": "video",
+     "title": "Wherever You Are",
+     "rawTitle": "Martin Garrix & DubVision feat. Shaun Farrugia - Wherever You Are (Official Video)",
+     "artist": "Martin Garrix",
+     "album": "Ritmo",
+     "genre": "Electrónica",
+     "moods": [],
+     "dur": 216,
+     "views": 12000000,
+     "thumb": "https://i.ytimg.com/vi/gf9BNJufcmU/hqdefault.jpg",
+     "external": true,
+     "rank": 43
     },
     {
      "yt": "Tt7KcLSvjBU",
@@ -4037,23 +4005,23 @@
      "views": 11000000,
      "thumb": "https://i.ytimg.com/vi/Tt7KcLSvjBU/hqdefault.jpg",
      "external": true,
-     "rank": 47
+     "rank": 44
     },
     {
-     "yt": "Mz-BEi3oTBo",
-     "id": "yt-Mz-BEi3oTBo",
+     "yt": "ZaAyTrhjK28",
+     "id": "yt-ZaAyTrhjK28",
      "kind": "video",
-     "title": "The Nights (Traducida al Español)",
-     "rawTitle": "Avicii - The Nights (Traducida al Español)",
-     "artist": "Aureal",
+     "title": "Summer",
+     "rawTitle": "Calvin Harris - Summer (Lyrics)",
+     "artist": "7clouds",
      "album": "Ritmo",
      "genre": "Pop",
      "moods": [],
-     "dur": 188,
-     "views": 9300000,
-     "thumb": "https://i.ytimg.com/vi/Mz-BEi3oTBo/hqdefault.jpg",
+     "dur": 220,
+     "views": 10000000,
+     "thumb": "https://i.ytimg.com/vi/ZaAyTrhjK28/hqdefault.jpg",
      "external": true,
-     "rank": 48
+     "rank": 45
     },
     {
      "yt": "_QcgxGxk1kQ",
@@ -4071,7 +4039,7 @@
      "external": true,
      "decade": null,
      "_score": 88,
-     "rank": 49
+     "rank": 46
     },
     {
      "yt": "NInmyb-q4_A",
@@ -4086,6 +4054,54 @@
      "dur": 199,
      "views": 5600000,
      "thumb": "https://i.ytimg.com/vi/NInmyb-q4_A/hqdefault.jpg",
+     "external": true,
+     "rank": 47
+    },
+    {
+     "yt": "tEFjpcNpQeU",
+     "id": "yt-tEFjpcNpQeU",
+     "kind": "video",
+     "title": "Not Giving Up On Us",
+     "rawTitle": "Martin Garrix & Aitana - Not Giving Up On Us (Official Video)",
+     "artist": "Martin Garrix y Aitana",
+     "album": "Ritmo",
+     "genre": "Electrónica",
+     "moods": [],
+     "dur": 227,
+     "views": 2000000,
+     "thumb": "https://i.ytimg.com/vi/tEFjpcNpQeU/hqdefault.jpg",
+     "external": true,
+     "rank": 48
+    },
+    {
+     "yt": "8dTcKPjJJbA",
+     "id": "yt-8dTcKPjJJbA",
+     "kind": "video",
+     "title": "Before You Know It",
+     "rawTitle": "Kygo, Ava Max - Before You Know It",
+     "artist": "Kygo",
+     "album": "Ritmo",
+     "genre": "Pop",
+     "moods": [],
+     "dur": 174,
+     "views": 1300000,
+     "thumb": "https://i.ytimg.com/vi/8dTcKPjJJbA/hqdefault.jpg",
+     "external": true,
+     "rank": 49
+    },
+    {
+     "yt": "3Wkv2RzZjYE",
+     "id": "yt-3Wkv2RzZjYE",
+     "kind": "video",
+     "title": "Memories",
+     "rawTitle": "David Guetta & Kid Cudi - Memories",
+     "artist": "LatinHype",
+     "album": "Ritmo",
+     "genre": "Latino",
+     "moods": [],
+     "dur": 211,
+     "views": 326000,
+     "thumb": "https://i.ytimg.com/vi/3Wkv2RzZjYE/hqdefault.jpg",
      "external": true,
      "rank": 50
     }
@@ -4132,22 +4148,6 @@
      "rank": 2
     },
     {
-     "yt": "l0U7SxXHkPY",
-     "id": "yt-l0U7SxXHkPY",
-     "kind": "video",
-     "title": "Life Is Good ft. Drake",
-     "rawTitle": "Future - Life Is Good (Official Music Video) ft. Drake",
-     "artist": "Future",
-     "album": "Ritmo",
-     "genre": "Hip-Hop",
-     "moods": [],
-     "dur": 336,
-     "views": 2289000000,
-     "thumb": "https://i.ytimg.com/vi/l0U7SxXHkPY/hqdefault.jpg",
-     "external": true,
-     "rank": 3
-    },
-    {
      "yt": "uxpDa-c-4Mc",
      "id": "yt-uxpDa-c-4Mc",
      "kind": "video",
@@ -4161,7 +4161,7 @@
      "views": 2174000000,
      "thumb": "https://i.ytimg.com/vi/uxpDa-c-4Mc/hqdefault.jpg",
      "external": true,
-     "rank": 4
+     "rank": 3
     },
     {
      "yt": "j5-yKhDd64s",
@@ -4174,10 +4174,10 @@
      "genre": "Hip-Hop",
      "moods": [],
      "dur": 259,
-     "views": 2152000000,
+     "views": 2153000000,
      "thumb": "https://i.ytimg.com/vi/j5-yKhDd64s/hqdefault.jpg",
      "external": true,
-     "rank": 5
+     "rank": 4
     },
     {
      "yt": "_CL6n0FJZpk",
@@ -4190,28 +4190,12 @@
      "genre": "Hip-Hop",
      "moods": [],
      "dur": 291,
-     "views": 1785000000,
+     "views": 1786000000,
      "thumb": "https://i.ytimg.com/vi/_CL6n0FJZpk/hqdefault.jpg",
      "external": true,
      "decade": null,
      "_score": 100,
-     "rank": 6
-    },
-    {
-     "yt": "xpVfcZ0ZcFM",
-     "id": "yt-xpVfcZ0ZcFM",
-     "kind": "video",
-     "title": "God's Plan",
-     "rawTitle": "Drake - God's Plan",
-     "artist": "Drake",
-     "album": "Ritmo",
-     "genre": "Hip-Hop",
-     "moods": [],
-     "dur": 357,
-     "views": 1742000000,
-     "thumb": "https://i.ytimg.com/vi/xpVfcZ0ZcFM/hqdefault.jpg",
-     "external": true,
-     "rank": 7
+     "rank": 5
     },
     {
      "yt": "S9bCLPwzSC0",
@@ -4227,23 +4211,7 @@
      "views": 1675000000,
      "thumb": "https://i.ytimg.com/vi/S9bCLPwzSC0/hqdefault.jpg",
      "external": true,
-     "rank": 8
-    },
-    {
-     "yt": "XbGs_qK2PQA",
-     "id": "yt-XbGs_qK2PQA",
-     "kind": "video",
-     "title": "Rap God (Explicit)",
-     "rawTitle": "Eminem - Rap God (Explicit)",
-     "artist": "EminemMusic",
-     "album": "Ritmo",
-     "genre": "Hip-Hop",
-     "moods": [],
-     "dur": 370,
-     "views": 1587000000,
-     "thumb": "https://i.ytimg.com/vi/XbGs_qK2PQA/hqdefault.jpg",
-     "external": true,
-     "rank": 9
+     "rank": 6
     },
     {
      "yt": "6ONRf7h3Mdk",
@@ -4259,7 +4227,7 @@
      "views": 1435000000,
      "thumb": "https://i.ytimg.com/vi/6ONRf7h3Mdk/hqdefault.jpg",
      "external": true,
-     "rank": 10
+     "rank": 7
     },
     {
      "yt": "eJO5HU_7_1w",
@@ -4275,7 +4243,7 @@
      "views": 1213000000,
      "thumb": "https://i.ytimg.com/vi/eJO5HU_7_1w/hqdefault.jpg",
      "external": true,
-     "rank": 11
+     "rank": 8
     },
     {
      "yt": "Dst9gZkq1a8",
@@ -4291,7 +4259,7 @@
      "views": 1175000000,
      "thumb": "https://i.ytimg.com/vi/Dst9gZkq1a8/hqdefault.jpg",
      "external": true,
-     "rank": 12
+     "rank": 9
     },
     {
      "yt": "tvTRZJ-4EyI",
@@ -4307,7 +4275,7 @@
      "views": 1133000000,
      "thumb": "https://i.ytimg.com/vi/tvTRZJ-4EyI/hqdefault.jpg",
      "external": true,
-     "rank": 13
+     "rank": 10
     },
     {
      "yt": "41qC3w3UUkU",
@@ -4327,23 +4295,7 @@
      "external": true,
      "decade": null,
      "_score": 91,
-     "rank": 14
-    },
-    {
-     "yt": "ytQ5CYE1VZw",
-     "id": "yt-ytQ5CYE1VZw",
-     "kind": "video",
-     "title": "Till I Collapse",
-     "rawTitle": "Eminem - Till I Collapse [HD]",
-     "artist": "msvogue23",
-     "album": "Ritmo",
-     "genre": "Hip-Hop",
-     "moods": [],
-     "dur": 299,
-     "views": 905000000,
-     "thumb": "https://i.ytimg.com/vi/ytQ5CYE1VZw/hqdefault.jpg",
-     "external": true,
-     "rank": 15
+     "rank": 11
     },
     {
      "yt": "gOMhN-hfMtY",
@@ -4359,7 +4311,7 @@
      "views": 888000000,
      "thumb": "https://i.ytimg.com/vi/gOMhN-hfMtY/hqdefault.jpg",
      "external": true,
-     "rank": 16
+     "rank": 12
     },
     {
      "yt": "tfSS1e3kYeo",
@@ -4375,7 +4327,7 @@
      "views": 846000000,
      "thumb": "https://i.ytimg.com/vi/tfSS1e3kYeo/hqdefault.jpg",
      "external": true,
-     "rank": 17
+     "rank": 13
     },
     {
      "yt": "JQbjS0_ZfJ0",
@@ -4391,7 +4343,7 @@
      "views": 799000000,
      "thumb": "https://i.ytimg.com/vi/JQbjS0_ZfJ0/hqdefault.jpg",
      "external": true,
-     "rank": 18
+     "rank": 14
     },
     {
      "yt": "JFm7YDVlqnI",
@@ -4407,7 +4359,7 @@
      "views": 611000000,
      "thumb": "https://i.ytimg.com/vi/JFm7YDVlqnI/hqdefault.jpg",
      "external": true,
-     "rank": 19
+     "rank": 15
     },
     {
      "yt": "28hYUZMufDg",
@@ -4425,7 +4377,7 @@
      "external": true,
      "decade": null,
      "_score": 91,
-     "rank": 20
+     "rank": 16
     },
     {
      "yt": "_EyZUTDAH0U",
@@ -4441,7 +4393,7 @@
      "views": 568000000,
      "thumb": "https://i.ytimg.com/vi/_EyZUTDAH0U/hqdefault.jpg",
      "external": true,
-     "rank": 21
+     "rank": 17
     },
     {
      "yt": "PsO6ZnUZI0g",
@@ -4457,7 +4409,7 @@
      "views": 567000000,
      "thumb": "https://i.ytimg.com/vi/PsO6ZnUZI0g/hqdefault.jpg",
      "external": true,
-     "rank": 22
+     "rank": 18
     },
     {
      "yt": "xFYQQPAOz7Y",
@@ -4475,7 +4427,7 @@
      "external": true,
      "decade": null,
      "_score": 96,
-     "rank": 23
+     "rank": 19
     },
     {
      "yt": "H58vbez_m4E",
@@ -4491,7 +4443,7 @@
      "views": 530000000,
      "thumb": "https://i.ytimg.com/vi/H58vbez_m4E/hqdefault.jpg",
      "external": true,
-     "rank": 24
+     "rank": 20
     },
     {
      "yt": "gG_dA32oH44",
@@ -4507,7 +4459,7 @@
      "views": 474000000,
      "thumb": "https://i.ytimg.com/vi/gG_dA32oH44/hqdefault.jpg",
      "external": true,
-     "rank": 25
+     "rank": 21
     },
     {
      "yt": "4D89Qr5vH6U",
@@ -4525,7 +4477,25 @@
      "external": true,
      "decade": null,
      "_score": 96,
-     "rank": 26
+     "rank": 22
+    },
+    {
+     "yt": "eHyl9KG9RWA",
+     "id": "yt-eHyl9KG9RWA",
+     "kind": "video",
+     "title": "3:59 AM",
+     "rawTitle": "DIVINE - 3:59 AM | Prod. by Stunnah Beatz | Official Music Video",
+     "artist": "DIVINE",
+     "album": "Ritmo",
+     "genre": "Hip-Hop",
+     "moods": [],
+     "dur": 287,
+     "views": 380000000,
+     "thumb": "https://i.ytimg.com/vi/eHyl9KG9RWA/hqdefault.jpg",
+     "external": true,
+     "decade": null,
+     "_score": 96,
+     "rank": 23
     },
     {
      "yt": "pDddlvCfTiw",
@@ -4543,7 +4513,7 @@
      "external": true,
      "decade": null,
      "_score": 96,
-     "rank": 27
+     "rank": 24
     },
     {
      "yt": "9dcVOmEQzKA",
@@ -4559,7 +4529,23 @@
      "views": 338000000,
      "thumb": "https://i.ytimg.com/vi/9dcVOmEQzKA/hqdefault.jpg",
      "external": true,
-     "rank": 28
+     "rank": 25
+    },
+    {
+     "yt": "cimoNqiulUE",
+     "id": "yt-cimoNqiulUE",
+     "kind": "video",
+     "title": "Headlines (Explicit)",
+     "rawTitle": "Drake - Headlines (Explicit)",
+     "artist": "Drake",
+     "album": "Ritmo",
+     "genre": "Hip-Hop",
+     "moods": [],
+     "dur": 244,
+     "views": 334000000,
+     "thumb": "https://i.ytimg.com/vi/cimoNqiulUE/hqdefault.jpg",
+     "external": true,
+     "rank": 26
     },
     {
      "yt": "hOHKltAiKXQ",
@@ -4577,7 +4563,7 @@
      "external": true,
      "decade": null,
      "_score": 96,
-     "rank": 29
+     "rank": 27
     },
     {
      "yt": "d-JBBNg8YKs",
@@ -4593,7 +4579,23 @@
      "views": 321000000,
      "thumb": "https://i.ytimg.com/vi/d-JBBNg8YKs/hqdefault.jpg",
      "external": true,
-     "rank": 30
+     "rank": 28
+    },
+    {
+     "yt": "B5YNiCfWC3A",
+     "id": "yt-B5YNiCfWC3A",
+     "kind": "video",
+     "title": "Swimming Pools (Drank)",
+     "rawTitle": "Kendrick Lamar - Swimming Pools (Drank)",
+     "artist": "Kendrick Lamar",
+     "album": "Ritmo",
+     "genre": "Hip-Hop",
+     "moods": [],
+     "dur": 232,
+     "views": 295000000,
+     "thumb": "https://i.ytimg.com/vi/B5YNiCfWC3A/hqdefault.jpg",
+     "external": true,
+     "rank": 29
     },
     {
      "yt": "B9synWjqBn8",
@@ -4609,7 +4611,7 @@
      "views": 287000000,
      "thumb": "https://i.ytimg.com/vi/B9synWjqBn8/hqdefault.jpg",
      "external": true,
-     "rank": 31
+     "rank": 30
     },
     {
      "yt": "ox7RsX1Ee34",
@@ -4625,23 +4627,7 @@
      "views": 265000000,
      "thumb": "https://i.ytimg.com/vi/ox7RsX1Ee34/hqdefault.jpg",
      "external": true,
-     "rank": 32
-    },
-    {
-     "yt": "Co0tTeuUVhU",
-     "id": "yt-Co0tTeuUVhU",
-     "kind": "video",
-     "title": "Heartless",
-     "rawTitle": "Kanye West - Heartless",
-     "artist": "Kanye West",
-     "album": "Ritmo",
-     "genre": "Hip-Hop",
-     "moods": [],
-     "dur": 221,
-     "views": 262000000,
-     "thumb": "https://i.ytimg.com/vi/Co0tTeuUVhU/hqdefault.jpg",
-     "external": true,
-     "rank": 33
+     "rank": 31
     },
     {
      "yt": "wYeFAlVC8qU",
@@ -4657,7 +4643,25 @@
      "views": 255000000,
      "thumb": "https://i.ytimg.com/vi/wYeFAlVC8qU/hqdefault.jpg",
      "external": true,
-     "rank": 34
+     "rank": 32
+    },
+    {
+     "yt": "0FnZO-U5oHo",
+     "id": "yt-0FnZO-U5oHo",
+     "kind": "video",
+     "title": "8 ASLE",
+     "rawTitle": "8 ASLE - SUKHA | GURLEZ AKHTAR | CHANI NATTAN | PRODGK",
+     "artist": "SUKHA",
+     "album": "Ritmo",
+     "genre": "Hip-Hop",
+     "moods": [],
+     "dur": 161,
+     "views": 240000000,
+     "thumb": "https://i.ytimg.com/vi/0FnZO-U5oHo/hqdefault.jpg",
+     "external": true,
+     "decade": null,
+     "_score": 96,
+     "rank": 33
     },
     {
      "yt": "E58qLXBfLrs",
@@ -4673,7 +4677,7 @@
      "views": 238000000,
      "thumb": "https://i.ytimg.com/vi/E58qLXBfLrs/hqdefault.jpg",
      "external": true,
-     "rank": 35
+     "rank": 34
     },
     {
      "yt": "tBKYI3-3lMg",
@@ -4691,7 +4695,7 @@
      "external": true,
      "decade": null,
      "_score": 96,
-     "rank": 36
+     "rank": 35
     },
     {
      "yt": "ila-hAUXR5U",
@@ -4704,10 +4708,10 @@
      "genre": "Hip-Hop",
      "moods": [],
      "dur": 174,
-     "views": 220000000,
+     "views": 221000000,
      "thumb": "https://i.ytimg.com/vi/ila-hAUXR5U/hqdefault.jpg",
      "external": true,
-     "rank": 37
+     "rank": 36
     },
     {
      "yt": "0nF69UTw99E",
@@ -4723,7 +4727,7 @@
      "views": 209000000,
      "thumb": "https://i.ytimg.com/vi/0nF69UTw99E/hqdefault.jpg",
      "external": true,
-     "rank": 38
+     "rank": 37
     },
     {
      "yt": "HfWLgELllZs",
@@ -4739,7 +4743,7 @@
      "views": 190000000,
      "thumb": "https://i.ytimg.com/vi/HfWLgELllZs/hqdefault.jpg",
      "external": true,
-     "rank": 39
+     "rank": 38
     },
     {
      "yt": "MxEjnYdfLXU",
@@ -4755,7 +4759,7 @@
      "views": 188000000,
      "thumb": "https://i.ytimg.com/vi/MxEjnYdfLXU/hqdefault.jpg",
      "external": true,
-     "rank": 40
+     "rank": 39
     },
     {
      "yt": "KDorKy-13ak",
@@ -4771,7 +4775,7 @@
      "views": 188000000,
      "thumb": "https://i.ytimg.com/vi/KDorKy-13ak/hqdefault.jpg",
      "external": true,
-     "rank": 41
+     "rank": 40
     },
     {
      "yt": "Bm5iA4Zupek",
@@ -4787,7 +4791,7 @@
      "views": 182000000,
      "thumb": "https://i.ytimg.com/vi/Bm5iA4Zupek/hqdefault.jpg",
      "external": true,
-     "rank": 42
+     "rank": 41
     },
     {
      "yt": "U8F5G5wR1mk",
@@ -4803,7 +4807,39 @@
      "views": 164000000,
      "thumb": "https://i.ytimg.com/vi/U8F5G5wR1mk/hqdefault.jpg",
      "external": true,
+     "rank": 42
+    },
+    {
+     "yt": "m1a_GqJf02M",
+     "id": "yt-m1a_GqJf02M",
+     "kind": "video",
+     "title": "God's Plan",
+     "rawTitle": "God's Plan",
+     "artist": "Drake",
+     "album": "Ritmo",
+     "genre": "Hip-Hop",
+     "moods": [],
+     "dur": 199,
+     "views": 160000000,
+     "thumb": "https://i.ytimg.com/vi/m1a_GqJf02M/hqdefault.jpg",
+     "external": true,
      "rank": 43
+    },
+    {
+     "yt": "J87pJrxvJ5E",
+     "id": "yt-J87pJrxvJ5E",
+     "kind": "video",
+     "title": "PRIDE.",
+     "rawTitle": "PRIDE.",
+     "artist": "Kendrick Lamar",
+     "album": "Ritmo",
+     "genre": "Hip-Hop",
+     "moods": [],
+     "dur": 276,
+     "views": 158000000,
+     "thumb": "https://i.ytimg.com/vi/J87pJrxvJ5E/hqdefault.jpg",
+     "external": true,
+     "rank": 44
     },
     {
      "yt": "ZAz3rnLGthg",
@@ -4819,7 +4855,23 @@
      "views": 154000000,
      "thumb": "https://i.ytimg.com/vi/ZAz3rnLGthg/hqdefault.jpg",
      "external": true,
-     "rank": 44
+     "rank": 45
+    },
+    {
+     "yt": "THVbtGqEO1o",
+     "id": "yt-THVbtGqEO1o",
+     "kind": "video",
+     "title": "Fair Trade ft. Travis Scott",
+     "rawTitle": "Drake - Fair Trade (Audio) ft. Travis Scott",
+     "artist": "Drake",
+     "album": "Ritmo",
+     "genre": "Hip-Hop",
+     "moods": [],
+     "dur": 292,
+     "views": 152000000,
+     "thumb": "https://i.ytimg.com/vi/THVbtGqEO1o/hqdefault.jpg",
+     "external": true,
+     "rank": 46
     },
     {
      "yt": "LQ488QrqGE4",
@@ -4835,7 +4887,7 @@
      "views": 141000000,
      "thumb": "https://i.ytimg.com/vi/LQ488QrqGE4/hqdefault.jpg",
      "external": true,
-     "rank": 45
+     "rank": 47
     },
     {
      "yt": "ZX_mvoY_Hg0",
@@ -4851,7 +4903,7 @@
      "views": 134000000,
      "thumb": "https://i.ytimg.com/vi/ZX_mvoY_Hg0/hqdefault.jpg",
      "external": true,
-     "rank": 46
+     "rank": 48
     },
     {
      "yt": "BBAtAM7vtgc",
@@ -4867,54 +4919,24 @@
      "views": 132000000,
      "thumb": "https://i.ytimg.com/vi/BBAtAM7vtgc/hqdefault.jpg",
      "external": true,
-     "rank": 47
-    },
-    {
-     "yt": "SD4yRDY9mek",
-     "id": "yt-SD4yRDY9mek",
-     "kind": "video",
-     "title": "Janice STFU",
-     "rawTitle": "Drake - Janice STFU",
-     "artist": "Drake",
-     "album": "Ritmo",
-     "genre": "Hip-Hop",
-     "moods": [],
-     "dur": 237,
-     "views": 107000000,
-     "thumb": "https://i.ytimg.com/vi/SD4yRDY9mek/hqdefault.jpg",
-     "external": true,
-     "rank": 48
-    },
-    {
-     "yt": "3wkNLqetX0M",
-     "id": "yt-3wkNLqetX0M",
-     "kind": "video",
-     "title": "Not Like Us Drake Diss",
-     "rawTitle": "Kendrick Lamar - Not Like Us (Lyrics) Drake Diss",
-     "artist": "BagOnly",
-     "album": "Ritmo",
-     "genre": "Hip-Hop",
-     "moods": [],
-     "dur": 274,
-     "views": 73000000,
-     "thumb": "https://i.ytimg.com/vi/3wkNLqetX0M/hqdefault.jpg",
-     "external": true,
      "rank": 49
     },
     {
-     "yt": "3OUdeW4HmgE",
-     "id": "yt-3OUdeW4HmgE",
+     "yt": "e2kIhlfmOJw",
+     "id": "yt-e2kIhlfmOJw",
      "kind": "video",
-     "title": "FE!N",
-     "rawTitle": "Travis Scott - FE!N (Lyrics)",
-     "artist": "Vibe Music",
+     "title": "Dubplate - Little Lion Sound - Hip-Hop Freestyle",
+     "rawTitle": "General Levy - Dubplate - Little Lion Sound - Hip-Hop Freestyle",
+     "artist": "Little Lion Sound",
      "album": "Ritmo",
      "genre": "Hip-Hop",
      "moods": [],
-     "dur": 194,
-     "views": 67000000,
-     "thumb": "https://i.ytimg.com/vi/3OUdeW4HmgE/hqdefault.jpg",
+     "dur": 199,
+     "views": 114000000,
+     "thumb": "https://i.ytimg.com/vi/e2kIhlfmOJw/hqdefault.jpg",
      "external": true,
+     "decade": null,
+     "_score": 96,
      "rank": 50
     }
    ]
@@ -4924,36 +4946,20 @@
    "label": "R&B",
    "tracks": [
     {
-     "yt": "uelHwf8o7_U",
-     "id": "yt-uelHwf8o7_U",
+     "yt": "OPf0YbXqDm0",
+     "id": "yt-OPf0YbXqDm0",
      "kind": "video",
-     "title": "Love The Way You Lie ft. Rihanna",
-     "rawTitle": "Eminem - Love The Way You Lie ft. Rihanna",
-     "artist": "EminemMusic",
+     "title": "Uptown Funk ft. Bruno Mars",
+     "rawTitle": "Mark Ronson - Uptown Funk (Official Video) ft. Bruno Mars",
+     "artist": "Mark Ronson",
      "album": "Ritmo",
-     "genre": "Hip-Hop",
+     "genre": "R&B",
      "moods": [],
-     "dur": 267,
-     "views": 3260000000,
-     "thumb": "https://i.ytimg.com/vi/uelHwf8o7_U/hqdefault.jpg",
+     "dur": 271,
+     "views": 5970000000,
+     "thumb": "https://i.ytimg.com/vi/OPf0YbXqDm0/hqdefault.jpg",
      "external": true,
      "rank": 1
-    },
-    {
-     "yt": "kOkQ4T5WO9E",
-     "id": "yt-kOkQ4T5WO9E",
-     "kind": "video",
-     "title": "This Is What You Came For",
-     "rawTitle": "Calvin Harris, Rihanna - This Is What You Came For (Official Video)",
-     "artist": "Calvin Harris",
-     "album": "Ritmo",
-     "genre": "Electrónica",
-     "moods": [],
-     "dur": 240,
-     "views": 2988000000,
-     "thumb": "https://i.ytimg.com/vi/kOkQ4T5WO9E/hqdefault.jpg",
-     "external": true,
-     "rank": 2
     },
     {
      "yt": "lWA2pjMjpBs",
@@ -4969,23 +4975,7 @@
      "views": 2666000000,
      "thumb": "https://i.ytimg.com/vi/lWA2pjMjpBs/hqdefault.jpg",
      "external": true,
-     "rank": 3
-    },
-    {
-     "yt": "PMivT7MJ41M",
-     "id": "yt-PMivT7MJ41M",
-     "kind": "video",
-     "title": "That’s What I Like",
-     "rawTitle": "Bruno Mars - That’s What I Like [Official Music Video]",
-     "artist": "Bruno Mars",
-     "album": "Ritmo",
-     "genre": "R&B",
-     "moods": [],
-     "dur": 211,
-     "views": 2585000000,
-     "thumb": "https://i.ytimg.com/vi/PMivT7MJ41M/hqdefault.jpg",
-     "external": true,
-     "rank": 4
+     "rank": 2
     },
     {
      "yt": "XXYlFuWEuKI",
@@ -4998,10 +4988,10 @@
      "genre": "R&B",
      "moods": [],
      "dur": 249,
-     "views": 2362000000,
+     "views": 2363000000,
      "thumb": "https://i.ytimg.com/vi/XXYlFuWEuKI/hqdefault.jpg",
      "external": true,
-     "rank": 5
+     "rank": 3
     },
     {
      "yt": "yzTuBuRdAyA",
@@ -5017,7 +5007,7 @@
      "views": 2347000000,
      "thumb": "https://i.ytimg.com/vi/yzTuBuRdAyA/hqdefault.jpg",
      "external": true,
-     "rank": 6
+     "rank": 4
     },
     {
      "yt": "LjhCEhWiKXk",
@@ -5033,7 +5023,23 @@
      "views": 2245000000,
      "thumb": "https://i.ytimg.com/vi/LjhCEhWiKXk/hqdefault.jpg",
      "external": true,
-     "rank": 7
+     "rank": 5
+    },
+    {
+     "yt": "UqyT8IEBkvY",
+     "id": "yt-UqyT8IEBkvY",
+     "kind": "video",
+     "title": "24K Magic",
+     "rawTitle": "Bruno Mars - 24K Magic (Official Music Video)",
+     "artist": "Bruno Mars",
+     "album": "Ritmo",
+     "genre": "R&B",
+     "moods": [],
+     "dur": 227,
+     "views": 1828000000,
+     "thumb": "https://i.ytimg.com/vi/UqyT8IEBkvY/hqdefault.jpg",
+     "external": true,
+     "rank": 6
     },
     {
      "yt": "ekzHIouo8Q4",
@@ -5049,7 +5055,7 @@
      "views": 1595000000,
      "thumb": "https://i.ytimg.com/vi/ekzHIouo8Q4/hqdefault.jpg",
      "external": true,
-     "rank": 8
+     "rank": 7
     },
     {
      "yt": "HL1UzIK-flA",
@@ -5065,7 +5071,7 @@
      "views": 1550000000,
      "thumb": "https://i.ytimg.com/vi/HL1UzIK-flA/hqdefault.jpg",
      "external": true,
-     "rank": 9
+     "rank": 8
     },
     {
      "yt": "qFLhGq0060w",
@@ -5081,23 +5087,7 @@
      "views": 1511000000,
      "thumb": "https://i.ytimg.com/vi/qFLhGq0060w/hqdefault.jpg",
      "external": true,
-     "rank": 10
-    },
-    {
-     "yt": "e-fA-gBCkj0",
-     "id": "yt-e-fA-gBCkj0",
-     "kind": "video",
-     "title": "Locked Out Of Heaven",
-     "rawTitle": "Bruno Mars - Locked Out Of Heaven (Official Music Video)",
-     "artist": "Bruno Mars",
-     "album": "Ritmo",
-     "genre": "R&B",
-     "moods": [],
-     "dur": 235,
-     "views": 1336000000,
-     "thumb": "https://i.ytimg.com/vi/e-fA-gBCkj0/hqdefault.jpg",
-     "external": true,
-     "rank": 11
+     "rank": 9
     },
     {
      "yt": "CvBfHwUxHIk",
@@ -5113,7 +5103,7 @@
      "views": 1322000000,
      "thumb": "https://i.ytimg.com/vi/CvBfHwUxHIk/hqdefault.jpg",
      "external": true,
-     "rank": 12
+     "rank": 10
     },
     {
      "yt": "SR6iYWJxHqs",
@@ -5129,7 +5119,7 @@
      "views": 1289000000,
      "thumb": "https://i.ytimg.com/vi/SR6iYWJxHqs/hqdefault.jpg",
      "external": true,
-     "rank": 13
+     "rank": 11
     },
     {
      "yt": "M4ZoCHID9GI",
@@ -5145,7 +5135,7 @@
      "views": 1114000000,
      "thumb": "https://i.ytimg.com/vi/M4ZoCHID9GI/hqdefault.jpg",
      "external": true,
-     "rank": 14
+     "rank": 12
     },
     {
      "yt": "4NRXx6U8ABQ",
@@ -5161,7 +5151,7 @@
      "views": 1096000000,
      "thumb": "https://i.ytimg.com/vi/4NRXx6U8ABQ/hqdefault.jpg",
      "external": true,
-     "rank": 15
+     "rank": 13
     },
     {
      "yt": "sEhy-RXkNo0",
@@ -5177,7 +5167,7 @@
      "views": 1071000000,
      "thumb": "https://i.ytimg.com/vi/sEhy-RXkNo0/hqdefault.jpg",
      "external": true,
-     "rank": 16
+     "rank": 14
     },
     {
      "yt": "pa14VNsdSYM",
@@ -5193,7 +5183,7 @@
      "views": 1059000000,
      "thumb": "https://i.ytimg.com/vi/pa14VNsdSYM/hqdefault.jpg",
      "external": true,
-     "rank": 17
+     "rank": 15
     },
     {
      "yt": "HBxt_v0WF6Y",
@@ -5206,10 +5196,10 @@
      "genre": "R&B",
      "moods": [],
      "dur": 269,
-     "views": 906000000,
+     "views": 907000000,
      "thumb": "https://i.ytimg.com/vi/HBxt_v0WF6Y/hqdefault.jpg",
      "external": true,
-     "rank": 18
+     "rank": 16
     },
     {
      "yt": "waU75jdUnYw",
@@ -5225,7 +5215,7 @@
      "views": 836000000,
      "thumb": "https://i.ytimg.com/vi/waU75jdUnYw/hqdefault.jpg",
      "external": true,
-     "rank": 19
+     "rank": 17
     },
     {
      "yt": "yd8jh9QYfEs",
@@ -5241,7 +5231,7 @@
      "views": 829000000,
      "thumb": "https://i.ytimg.com/vi/yd8jh9QYfEs/hqdefault.jpg",
      "external": true,
-     "rank": 20
+     "rank": 18
     },
     {
      "yt": "nPvuNsRccVw",
@@ -5257,7 +5247,23 @@
      "views": 787000000,
      "thumb": "https://i.ytimg.com/vi/nPvuNsRccVw/hqdefault.jpg",
      "external": true,
-     "rank": 21
+     "rank": 19
+    },
+    {
+     "yt": "ehcVomMexkY",
+     "id": "yt-ehcVomMexkY",
+     "kind": "video",
+     "title": "Pour It Up (Explicit)",
+     "rawTitle": "Rihanna - Pour It Up (Explicit)",
+     "artist": "Rihanna",
+     "album": "Ritmo",
+     "genre": "R&B",
+     "moods": [],
+     "dur": 197,
+     "views": 560000000,
+     "thumb": "https://i.ytimg.com/vi/ehcVomMexkY/hqdefault.jpg",
+     "external": true,
+     "rank": 20
     },
     {
      "yt": "f1r0XZLNlGQ",
@@ -5273,7 +5279,7 @@
      "views": 509000000,
      "thumb": "https://i.ytimg.com/vi/f1r0XZLNlGQ/hqdefault.jpg",
      "external": true,
-     "rank": 22
+     "rank": 21
     },
     {
      "yt": "QMP-o8WXSPM",
@@ -5289,6 +5295,24 @@
      "views": 505000000,
      "thumb": "https://i.ytimg.com/vi/QMP-o8WXSPM/hqdefault.jpg",
      "external": true,
+     "rank": 22
+    },
+    {
+     "yt": "Lt2wjJlP2N4",
+     "id": "yt-Lt2wjJlP2N4",
+     "kind": "video",
+     "title": "T-Pain - Bartender ft. Akon",
+     "rawTitle": "T-Pain - Bartender (Official HD Video) ft. Akon",
+     "artist": "T Pain",
+     "album": "Ritmo",
+     "genre": "R&B",
+     "moods": [],
+     "dur": 241,
+     "views": 492000000,
+     "thumb": "https://i.ytimg.com/vi/Lt2wjJlP2N4/hqdefault.jpg",
+     "external": true,
+     "decade": null,
+     "_score": 96,
      "rank": 23
     },
     {
@@ -5339,6 +5363,8 @@
      "views": 384000000,
      "thumb": "https://i.ytimg.com/vi/Sv5yCzPCkv8/hqdefault.jpg",
      "external": true,
+     "decade": null,
+     "_score": 96,
      "rank": 26
     },
     {
@@ -5390,18 +5416,18 @@
      "rank": 29
     },
     {
-     "yt": "HjBo--1n8lI",
-     "id": "yt-HjBo--1n8lI",
+     "yt": "yXvyJDqqQec",
+     "id": "yt-yXvyJDqqQec",
      "kind": "video",
-     "title": "Rihanna’s FULL Apple Music Super Bowl LVII Halftime Show",
-     "rawTitle": "Rihanna’s FULL Apple Music Super Bowl LVII Halftime Show",
-     "artist": "NFL",
+     "title": "Rihanna Love On the Brain",
+     "rawTitle": "Rihanna Love On the Brain | Live at Global Citizen Festival 2016",
+     "artist": "Global Citizen",
      "album": "Ritmo",
      "genre": "R&B",
      "moods": [],
-     "dur": 831,
-     "views": 322000000,
-     "thumb": "https://i.ytimg.com/vi/HjBo--1n8lI/hqdefault.jpg",
+     "dur": 229,
+     "views": 277000000,
+     "thumb": "https://i.ytimg.com/vi/yXvyJDqqQec/hqdefault.jpg",
      "external": true,
      "rank": 30
     },
@@ -5552,22 +5578,6 @@
      "rank": 39
     },
     {
-     "yt": "V2G8ESoDXm8",
-     "id": "yt-V2G8ESoDXm8",
-     "kind": "video",
-     "title": "Saturn",
-     "rawTitle": "SZA - Saturn",
-     "artist": "SZA",
-     "album": "Ritmo",
-     "genre": "R&B",
-     "moods": [],
-     "dur": 188,
-     "views": 127000000,
-     "thumb": "https://i.ytimg.com/vi/V2G8ESoDXm8/hqdefault.jpg",
-     "external": true,
-     "rank": 40
-    },
-    {
      "yt": "r4l9bFqgMaQ",
      "id": "yt-r4l9bFqgMaQ",
      "kind": "video",
@@ -5580,6 +5590,22 @@
      "dur": 308,
      "views": 111000000,
      "thumb": "https://i.ytimg.com/vi/r4l9bFqgMaQ/hqdefault.jpg",
+     "external": true,
+     "rank": 40
+    },
+    {
+     "yt": "dMV31MWIjLE",
+     "id": "yt-dMV31MWIjLE",
+     "kind": "video",
+     "title": "Pyramids",
+     "rawTitle": "Pyramids",
+     "artist": "Blonded",
+     "album": "Ritmo",
+     "genre": "R&B",
+     "moods": [],
+     "dur": 593,
+     "views": 93000000,
+     "thumb": "https://i.ytimg.com/vi/dMV31MWIjLE/hqdefault.jpg",
      "external": true,
      "rank": 41
     },
@@ -5600,38 +5626,6 @@
      "rank": 42
     },
     {
-     "yt": "J3DWAJGaf7o",
-     "id": "yt-J3DWAJGaf7o",
-     "kind": "video",
-     "title": "Lost",
-     "rawTitle": "Lost",
-     "artist": "Blonded",
-     "album": "Ritmo",
-     "genre": "R&B",
-     "moods": [],
-     "dur": 235,
-     "views": 88000000,
-     "thumb": "https://i.ytimg.com/vi/J3DWAJGaf7o/hqdefault.jpg",
-     "external": true,
-     "rank": 43
-    },
-    {
-     "yt": "XnbsIl2BnWw",
-     "id": "yt-XnbsIl2BnWw",
-     "kind": "video",
-     "title": "Chanel",
-     "rawTitle": "Frank Ocean - Chanel",
-     "artist": "Blonded",
-     "album": "Ritmo",
-     "genre": "R&B",
-     "moods": [],
-     "dur": 211,
-     "views": 85000000,
-     "thumb": "https://i.ytimg.com/vi/XnbsIl2BnWw/hqdefault.jpg",
-     "external": true,
-     "rank": 44
-    },
-    {
      "yt": "AE005nZeF-A",
      "id": "yt-AE005nZeF-A",
      "kind": "video",
@@ -5645,7 +5639,23 @@
      "views": 84000000,
      "thumb": "https://i.ytimg.com/vi/AE005nZeF-A/hqdefault.jpg",
      "external": true,
-     "rank": 45
+     "rank": 43
+    },
+    {
+     "yt": "8ex38L8xtNI",
+     "id": "yt-8ex38L8xtNI",
+     "kind": "video",
+     "title": "House Of Balloons / Glass Table Girls",
+     "rawTitle": "The Weeknd - House Of Balloons / Glass Table Girls",
+     "artist": "The Weeknd",
+     "album": "Ritmo",
+     "genre": "Electrónica",
+     "moods": [],
+     "dur": 413,
+     "views": 81000000,
+     "thumb": "https://i.ytimg.com/vi/8ex38L8xtNI/hqdefault.jpg",
+     "external": true,
+     "rank": 44
     },
     {
      "yt": "_R2LiwXtuLQ",
@@ -5661,59 +5671,23 @@
      "views": 72000000,
      "thumb": "https://i.ytimg.com/vi/_R2LiwXtuLQ/hqdefault.jpg",
      "external": true,
+     "rank": 45
+    },
+    {
+     "yt": "uaLV003llhY",
+     "id": "yt-uaLV003llhY",
+     "kind": "video",
+     "title": "Pink Matter",
+     "rawTitle": "Pink Matter",
+     "artist": "Blonded",
+     "album": "Ritmo",
+     "genre": "R&B",
+     "moods": [],
+     "dur": 269,
+     "views": 58000000,
+     "thumb": "https://i.ytimg.com/vi/uaLV003llhY/hqdefault.jpg",
+     "external": true,
      "rank": 46
-    },
-    {
-     "yt": "NNd_ufPG3x4",
-     "id": "yt-NNd_ufPG3x4",
-     "kind": "video",
-     "title": "Nobody Gets Me",
-     "rawTitle": "SZA - Nobody Gets Me (Official Video)",
-     "artist": "SZA",
-     "album": "Ritmo",
-     "genre": "R&B",
-     "moods": [],
-     "dur": 183,
-     "views": 64000000,
-     "thumb": "https://i.ytimg.com/vi/NNd_ufPG3x4/hqdefault.jpg",
-     "external": true,
-     "rank": 47
-    },
-    {
-     "yt": "3eeIu7N7xS0",
-     "id": "yt-3eeIu7N7xS0",
-     "kind": "video",
-     "title": "So Into You",
-     "rawTitle": "So Into You",
-     "artist": "realtamiaworld",
-     "album": "Ritmo",
-     "genre": "R&B",
-     "moods": [],
-     "dur": 262,
-     "views": 61000000,
-     "thumb": "https://i.ytimg.com/vi/3eeIu7N7xS0/hqdefault.jpg",
-     "external": true,
-     "decade": null,
-     "_score": 92,
-     "rank": 48
-    },
-    {
-     "yt": "2ZTcvsdMR1c",
-     "id": "yt-2ZTcvsdMR1c",
-     "kind": "video",
-     "title": "Heaven Baby ft. ZAYN",
-     "rawTitle": "Ayra Starr - Heaven Baby ft. ZAYN",
-     "artist": "Ayra Starr y zayn",
-     "album": "Ritmo",
-     "genre": "R&B",
-     "moods": [],
-     "dur": 165,
-     "views": 46000000,
-     "thumb": "https://i.ytimg.com/vi/2ZTcvsdMR1c/hqdefault.jpg",
-     "external": true,
-     "decade": null,
-     "_score": 92,
-     "rank": 49
     },
     {
      "yt": "5YOEzmyM-Zs",
@@ -5729,6 +5703,58 @@
      "views": 42000000,
      "thumb": "https://i.ytimg.com/vi/5YOEzmyM-Zs/hqdefault.jpg",
      "external": true,
+     "rank": 47
+    },
+    {
+     "yt": "J2nV_tZkPFk",
+     "id": "yt-J2nV_tZkPFk",
+     "kind": "video",
+     "title": "LET 'EM KNOW",
+     "rawTitle": "LET 'EM KNOW",
+     "artist": "T.I.",
+     "album": "Ritmo",
+     "genre": "R&B",
+     "moods": [],
+     "dur": 180,
+     "views": 28000000,
+     "thumb": "https://i.ytimg.com/vi/J2nV_tZkPFk/hqdefault.jpg",
+     "external": true,
+     "decade": null,
+     "_score": 92,
+     "rank": 48
+    },
+    {
+     "yt": "BPvDlF0raWI",
+     "id": "yt-BPvDlF0raWI",
+     "kind": "video",
+     "title": "Novacane",
+     "rawTitle": "Frank Ocean - Novacane (Lyrics)",
+     "artist": "TheGoodVibe",
+     "album": "Ritmo",
+     "genre": "R&B",
+     "moods": [],
+     "dur": 303,
+     "views": 27000000,
+     "thumb": "https://i.ytimg.com/vi/BPvDlF0raWI/hqdefault.jpg",
+     "external": true,
+     "rank": 49
+    },
+    {
+     "yt": "BvrkNy0tJd0",
+     "id": "yt-BvrkNy0tJd0",
+     "kind": "video",
+     "title": "If I Didn't Know Better",
+     "rawTitle": "If I Didn't Know Better",
+     "artist": "Luther Vandross",
+     "album": "Ritmo",
+     "genre": "R&B",
+     "moods": [],
+     "dur": 248,
+     "views": 26000000,
+     "thumb": "https://i.ytimg.com/vi/BvrkNy0tJd0/hqdefault.jpg",
+     "external": true,
+     "decade": null,
+     "_score": 92,
      "rank": 50
     }
    ]
@@ -5737,22 +5763,6 @@
    "id": "indie",
    "label": "Indie",
    "tracks": [
-    {
-     "yt": "7wtfhZwyrcc",
-     "id": "yt-7wtfhZwyrcc",
-     "kind": "video",
-     "title": "Believer",
-     "rawTitle": "Imagine Dragons - Believer (Official Music Video)",
-     "artist": "ImagineDragons",
-     "album": "Ritmo",
-     "genre": "Indie",
-     "moods": [],
-     "dur": 217,
-     "views": 3098000000,
-     "thumb": "https://i.ytimg.com/vi/7wtfhZwyrcc/hqdefault.jpg",
-     "external": true,
-     "rank": 1
-    },
     {
      "yt": "fKopy74weus",
      "id": "yt-fKopy74weus",
@@ -5767,7 +5777,7 @@
      "views": 2473000000,
      "thumb": "https://i.ytimg.com/vi/fKopy74weus/hqdefault.jpg",
      "external": true,
-     "rank": 2
+     "rank": 1
     },
     {
      "yt": "YykjpeuMNEk",
@@ -5783,7 +5793,7 @@
      "views": 2320000000,
      "thumb": "https://i.ytimg.com/vi/YykjpeuMNEk/hqdefault.jpg",
      "external": true,
-     "rank": 3
+     "rank": 2
     },
     {
      "yt": "1G4isv_Fylg",
@@ -5799,7 +5809,7 @@
      "views": 2125000000,
      "thumb": "https://i.ytimg.com/vi/1G4isv_Fylg/hqdefault.jpg",
      "external": true,
-     "rank": 4
+     "rank": 3
     },
     {
      "yt": "QtXby3twMmI",
@@ -5815,7 +5825,7 @@
      "views": 1806000000,
      "thumb": "https://i.ytimg.com/vi/QtXby3twMmI/hqdefault.jpg",
      "external": true,
-     "rank": 5
+     "rank": 4
     },
     {
      "yt": "ktvTqknDobU",
@@ -5831,7 +5841,7 @@
      "views": 1579000000,
      "thumb": "https://i.ytimg.com/vi/ktvTqknDobU/hqdefault.jpg",
      "external": true,
-     "rank": 6
+     "rank": 5
     },
     {
      "yt": "yKNxeF4KMsY",
@@ -5847,39 +5857,7 @@
      "views": 1403000000,
      "thumb": "https://i.ytimg.com/vi/yKNxeF4KMsY/hqdefault.jpg",
      "external": true,
-     "rank": 7
-    },
-    {
-     "yt": "RB-RcX5DS5A",
-     "id": "yt-RB-RcX5DS5A",
-     "kind": "video",
-     "title": "The Scientist",
-     "rawTitle": "Coldplay - The Scientist (Official 4K Video)",
-     "artist": "Coldplay",
-     "album": "Ritmo",
-     "genre": "Indie",
-     "moods": [],
-     "dur": 266,
-     "views": 1385000000,
-     "thumb": "https://i.ytimg.com/vi/RB-RcX5DS5A/hqdefault.jpg",
-     "external": true,
-     "rank": 8
-    },
-    {
-     "yt": "mWRsgZuwf_8",
-     "id": "yt-mWRsgZuwf_8",
-     "kind": "video",
-     "title": "Demons",
-     "rawTitle": "Imagine Dragons - Demons (Official Music Video)",
-     "artist": "ImagineDragons",
-     "album": "Ritmo",
-     "genre": "Indie",
-     "moods": [],
-     "dur": 237,
-     "views": 1302000000,
-     "thumb": "https://i.ytimg.com/vi/mWRsgZuwf_8/hqdefault.jpg",
-     "external": true,
-     "rank": 9
+     "rank": 6
     },
     {
      "yt": "VPRjCeoBqrI",
@@ -5895,7 +5873,23 @@
      "views": 1135000000,
      "thumb": "https://i.ytimg.com/vi/VPRjCeoBqrI/hqdefault.jpg",
      "external": true,
-     "rank": 10
+     "rank": 7
+    },
+    {
+     "yt": "gOsM-DYAEhY",
+     "id": "yt-gOsM-DYAEhY",
+     "kind": "video",
+     "title": "Whatever It Takes",
+     "rawTitle": "Imagine Dragons - Whatever It Takes (Official Music Video)",
+     "artist": "ImagineDragons",
+     "album": "Ritmo",
+     "genre": "Indie",
+     "moods": [],
+     "dur": 220,
+     "views": 1105000000,
+     "thumb": "https://i.ytimg.com/vi/gOsM-DYAEhY/hqdefault.jpg",
+     "external": true,
+     "rank": 8
     },
     {
      "yt": "dvgZkm1xWPE",
@@ -5911,7 +5905,7 @@
      "views": 1095000000,
      "thumb": "https://i.ytimg.com/vi/dvgZkm1xWPE/hqdefault.jpg",
      "external": true,
-     "rank": 11
+     "rank": 9
     },
     {
      "yt": "uJ_1HMAGb4k",
@@ -5927,7 +5921,7 @@
      "views": 783000000,
      "thumb": "https://i.ytimg.com/vi/uJ_1HMAGb4k/hqdefault.jpg",
      "external": true,
-     "rank": 12
+     "rank": 10
     },
     {
      "yt": "k4V3Mo61fJM",
@@ -5943,23 +5937,7 @@
      "views": 751000000,
      "thumb": "https://i.ytimg.com/vi/k4V3Mo61fJM/hqdefault.jpg",
      "external": true,
-     "rank": 13
-    },
-    {
-     "yt": "W0DM5lcj6mw",
-     "id": "yt-W0DM5lcj6mw",
-     "kind": "video",
-     "title": "Believer",
-     "rawTitle": "Imagine Dragons - Believer (Lyrics)",
-     "artist": "7clouds",
-     "album": "Ritmo",
-     "genre": "Indie",
-     "moods": [],
-     "dur": 205,
-     "views": 736000000,
-     "thumb": "https://i.ytimg.com/vi/W0DM5lcj6mw/hqdefault.jpg",
-     "external": true,
-     "rank": 14
+     "rank": 11
     },
     {
      "yt": "0I647GU3Jsc",
@@ -5975,7 +5953,39 @@
      "views": 712000000,
      "thumb": "https://i.ytimg.com/vi/0I647GU3Jsc/hqdefault.jpg",
      "external": true,
-     "rank": 15
+     "rank": 12
+    },
+    {
+     "yt": "I-QfPUz1es8",
+     "id": "yt-I-QfPUz1es8",
+     "kind": "video",
+     "title": "Bad Liar",
+     "rawTitle": "Imagine Dragons - Bad Liar",
+     "artist": "ImagineDragons",
+     "album": "Ritmo",
+     "genre": "Indie",
+     "moods": [],
+     "dur": 284,
+     "views": 673000000,
+     "thumb": "https://i.ytimg.com/vi/I-QfPUz1es8/hqdefault.jpg",
+     "external": true,
+     "rank": 13
+    },
+    {
+     "yt": "sENM2wA_FTg",
+     "id": "yt-sENM2wA_FTg",
+     "kind": "video",
+     "title": "It's Time",
+     "rawTitle": "Imagine Dragons - It's Time (Official Music Video)",
+     "artist": "ImagineDragons",
+     "album": "Ritmo",
+     "genre": "Indie",
+     "moods": [],
+     "dur": 247,
+     "views": 632000000,
+     "thumb": "https://i.ytimg.com/vi/sENM2wA_FTg/hqdefault.jpg",
+     "external": true,
+     "rank": 14
     },
     {
      "yt": "d020hcWA_Wg",
@@ -5991,23 +6001,7 @@
      "views": 588000000,
      "thumb": "https://i.ytimg.com/vi/d020hcWA_Wg/hqdefault.jpg",
      "external": true,
-     "rank": 16
-    },
-    {
-     "yt": "TO-_3tck2tg",
-     "id": "yt-TO-_3tck2tg",
-     "kind": "video",
-     "title": "Bones",
-     "rawTitle": "Imagine Dragons - Bones (Official Music Video)",
-     "artist": "ImagineDragons",
-     "album": "Ritmo",
-     "genre": "Indie",
-     "moods": [],
-     "dur": 166,
-     "views": 465000000,
-     "thumb": "https://i.ytimg.com/vi/TO-_3tck2tg/hqdefault.jpg",
-     "external": true,
-     "rank": 17
+     "rank": 15
     },
     {
      "yt": "vOXZkm9p_zY",
@@ -6023,7 +6017,7 @@
      "views": 381000000,
      "thumb": "https://i.ytimg.com/vi/vOXZkm9p_zY/hqdefault.jpg",
      "external": true,
-     "rank": 18
+     "rank": 16
     },
     {
      "yt": "PvM79DJ2PmM",
@@ -6041,7 +6035,7 @@
      "external": true,
      "decade": null,
      "_score": 96,
-     "rank": 19
+     "rank": 17
     },
     {
      "yt": "gnIZ7RMuLpU",
@@ -6056,6 +6050,40 @@
      "dur": 227,
      "views": 330000000,
      "thumb": "https://i.ytimg.com/vi/gnIZ7RMuLpU/hqdefault.jpg",
+     "external": true,
+     "rank": 18
+    },
+    {
+     "yt": "3vEiqil5d3Q",
+     "id": "yt-3vEiqil5d3Q",
+     "kind": "video",
+     "title": "Notion",
+     "rawTitle": "Notion",
+     "artist": "The Rare Occasions",
+     "album": "Ritmo",
+     "genre": "Indie",
+     "moods": [],
+     "dur": 196,
+     "views": 313000000,
+     "thumb": "https://i.ytimg.com/vi/3vEiqil5d3Q/hqdefault.jpg",
+     "external": true,
+     "decade": null,
+     "_score": 96,
+     "rank": 19
+    },
+    {
+     "yt": "Y2NkuFIlLEo",
+     "id": "yt-Y2NkuFIlLEo",
+     "kind": "video",
+     "title": "Wrecked",
+     "rawTitle": "Imagine Dragons - Wrecked (Official Music Video)",
+     "artist": "ImagineDragons",
+     "album": "Ritmo",
+     "genre": "Indie",
+     "moods": [],
+     "dur": 277,
+     "views": 248000000,
+     "thumb": "https://i.ytimg.com/vi/Y2NkuFIlLEo/hqdefault.jpg",
      "external": true,
      "rank": 20
     },
@@ -6096,36 +6124,20 @@
      "rank": 22
     },
     {
-     "yt": "Te3_VlimRw0",
-     "id": "yt-Te3_VlimRw0",
+     "yt": "kcASPx3-HuI",
+     "id": "yt-kcASPx3-HuI",
      "kind": "video",
-     "title": "Sharks",
-     "rawTitle": "Imagine Dragons - Sharks (Official Music Video)",
-     "artist": "ImagineDragons",
+     "title": "Trouble",
+     "rawTitle": "Coldplay - Trouble (Official video)",
+     "artist": "Coldplay",
      "album": "Ritmo",
      "genre": "Indie",
      "moods": [],
-     "dur": 217,
-     "views": 214000000,
-     "thumb": "https://i.ytimg.com/vi/Te3_VlimRw0/hqdefault.jpg",
+     "dur": 291,
+     "views": 175000000,
+     "thumb": "https://i.ytimg.com/vi/kcASPx3-HuI/hqdefault.jpg",
      "external": true,
      "rank": 23
-    },
-    {
-     "yt": "wycjnCCgUes",
-     "id": "yt-wycjnCCgUes",
-     "kind": "video",
-     "title": "Feels Like We Only Go Backwards",
-     "rawTitle": "Tame Impala - Feels Like We Only Go Backwards (Official Video)",
-     "artist": "Tame Impala",
-     "album": "Ritmo",
-     "genre": "Indie",
-     "moods": [],
-     "dur": 200,
-     "views": 165000000,
-     "thumb": "https://i.ytimg.com/vi/wycjnCCgUes/hqdefault.jpg",
-     "external": true,
-     "rank": 24
     },
     {
      "yt": "2g5xkLqIElU",
@@ -6141,6 +6153,24 @@
      "views": 129000000,
      "thumb": "https://i.ytimg.com/vi/2g5xkLqIElU/hqdefault.jpg",
      "external": true,
+     "rank": 24
+    },
+    {
+     "yt": "BI9HQCzpDgQ",
+     "id": "yt-BI9HQCzpDgQ",
+     "kind": "video",
+     "title": "Earrings",
+     "rawTitle": "Earrings",
+     "artist": "Malcolm Todd",
+     "album": "Ritmo",
+     "genre": "Indie",
+     "moods": [],
+     "dur": 152,
+     "views": 117000000,
+     "thumb": "https://i.ytimg.com/vi/BI9HQCzpDgQ/hqdefault.jpg",
+     "external": true,
+     "decade": null,
+     "_score": 96,
      "rank": 25
     },
     {
@@ -6192,18 +6222,18 @@
      "rank": 28
     },
     {
-     "yt": "fXSovfzyx28",
-     "id": "yt-fXSovfzyx28",
+     "yt": "v08qmr8m_-w",
+     "id": "yt-v08qmr8m_-w",
      "kind": "video",
-     "title": "Life In Technicolor ii",
-     "rawTitle": "Coldplay - Life In Technicolor ii (Official Video)",
-     "artist": "Coldplay",
+     "title": "Eyes Closed",
+     "rawTitle": "Imagine Dragons - Eyes Closed (Official Music Video)",
+     "artist": "ImagineDragons",
      "album": "Ritmo",
      "genre": "Indie",
      "moods": [],
-     "dur": 267,
-     "views": 71000000,
-     "thumb": "https://i.ytimg.com/vi/fXSovfzyx28/hqdefault.jpg",
+     "dur": 249,
+     "views": 73000000,
+     "thumb": "https://i.ytimg.com/vi/v08qmr8m_-w/hqdefault.jpg",
      "external": true,
      "rank": 29
     },
@@ -6272,6 +6302,22 @@
      "rank": 33
     },
     {
+     "yt": "-ed6UeDp1ek",
+     "id": "yt--ed6UeDp1ek",
+     "kind": "video",
+     "title": "Let It Happen",
+     "rawTitle": "Tame Impala - Let It Happen (Official Audio)",
+     "artist": "Tame Impala",
+     "album": "Ritmo",
+     "genre": "Indie",
+     "moods": [],
+     "dur": 475,
+     "views": 40000000,
+     "thumb": "https://i.ytimg.com/vi/-ed6UeDp1ek/hqdefault.jpg",
+     "external": true,
+     "rank": 34
+    },
+    {
      "yt": "HWyzKmXquJk",
      "id": "yt-HWyzKmXquJk",
      "kind": "video",
@@ -6285,7 +6331,7 @@
      "views": 32000000,
      "thumb": "https://i.ytimg.com/vi/HWyzKmXquJk/hqdefault.jpg",
      "external": true,
-     "rank": 34
+     "rank": 35
     },
     {
      "yt": "VXXD1Qxpisw",
@@ -6300,22 +6346,6 @@
      "dur": 215,
      "views": 15000000,
      "thumb": "https://i.ytimg.com/vi/VXXD1Qxpisw/hqdefault.jpg",
-     "external": true,
-     "rank": 35
-    },
-    {
-     "yt": "qETfaJXx22g",
-     "id": "yt-qETfaJXx22g",
-     "kind": "video",
-     "title": "We're Going Home",
-     "rawTitle": "Vance Joy  - We're Going Home [Official Video]",
-     "artist": "Vance Joy",
-     "album": "Ritmo",
-     "genre": "Indie",
-     "moods": [],
-     "dur": 217,
-     "views": 15000000,
-     "thumb": "https://i.ytimg.com/vi/qETfaJXx22g/hqdefault.jpg",
      "external": true,
      "rank": 36
     },
@@ -6386,38 +6416,6 @@
      "rank": 40
     },
     {
-     "yt": "HXSIxi-VUBM",
-     "id": "yt-HXSIxi-VUBM",
-     "kind": "video",
-     "title": "Riptide",
-     "rawTitle": "Vance Joy - Riptide (Lyrics)",
-     "artist": "Lost Panda",
-     "album": "Ritmo",
-     "genre": "Indie",
-     "moods": [],
-     "dur": 205,
-     "views": 6000000,
-     "thumb": "https://i.ytimg.com/vi/HXSIxi-VUBM/hqdefault.jpg",
-     "external": true,
-     "rank": 41
-    },
-    {
-     "yt": "Ps7mzz66Iwg",
-     "id": "yt-Ps7mzz66Iwg",
-     "kind": "video",
-     "title": "Imagine Dragons, Lil Baby - No olvides de dónde vienes",
-     "rawTitle": "Imagine Dragons, Lil Baby - No olvides de dónde vienes (Video musical oficial)",
-     "artist": "ImagineDragons y 4 más",
-     "album": "Ritmo",
-     "genre": "Indie",
-     "moods": [],
-     "dur": 201,
-     "views": 5000000,
-     "thumb": "https://i.ytimg.com/vi/Ps7mzz66Iwg/hqdefault.jpg",
-     "external": true,
-     "rank": 42
-    },
-    {
      "yt": "xr67ydtiI0M",
      "id": "yt-xr67ydtiI0M",
      "kind": "video",
@@ -6431,24 +6429,56 @@
      "views": 4800000,
      "thumb": "https://i.ytimg.com/vi/xr67ydtiI0M/hqdefault.jpg",
      "external": true,
-     "rank": 43
+     "rank": 41
     },
     {
-     "yt": "m6M8TdX2Zr4",
-     "id": "yt-m6M8TdX2Zr4",
+     "yt": "7RREsx9lnNI",
+     "id": "yt-7RREsx9lnNI",
      "kind": "video",
-     "title": "Giving Up Air",
-     "rawTitle": "The Temper Trap - Giving Up Air (Official Music Video)",
-     "artist": "The Temper Trap y Mushroom",
+     "title": "Clarity",
+     "rawTitle": "Vance Joy - Clarity [Official Video]",
+     "artist": "Vance Joy",
      "album": "Ritmo",
-     "genre": "Trap",
+     "genre": "Indie",
      "moods": [],
-     "dur": 288,
-     "views": 1300000,
-     "thumb": "https://i.ytimg.com/vi/m6M8TdX2Zr4/hqdefault.jpg",
+     "dur": 254,
+     "views": 3600000,
+     "thumb": "https://i.ytimg.com/vi/7RREsx9lnNI/hqdefault.jpg",
+     "external": true,
+     "rank": 42
+    },
+    {
+     "yt": "Mqc37ItMefM",
+     "id": "yt-Mqc37ItMefM",
+     "kind": "video",
+     "title": "Accomplice",
+     "rawTitle": "The VANNS - Accomplice (Official Video)",
+     "artist": "THE VANNS",
+     "album": "Ritmo",
+     "genre": "Indie",
+     "moods": [],
+     "dur": 284,
+     "views": 2600000,
+     "thumb": "https://i.ytimg.com/vi/Mqc37ItMefM/hqdefault.jpg",
      "external": true,
      "decade": null,
      "_score": 88,
+     "rank": 43
+    },
+    {
+     "yt": "S1JX8dg0yvA",
+     "id": "yt-S1JX8dg0yvA",
+     "kind": "video",
+     "title": "Riptide",
+     "rawTitle": "Vance Joy - Riptide (Sub. Español + Lyrics)",
+     "artist": "sweetblue.",
+     "album": "Ritmo",
+     "genre": "Indie",
+     "moods": [],
+     "dur": 201,
+     "views": 1400000,
+     "thumb": "https://i.ytimg.com/vi/S1JX8dg0yvA/hqdefault.jpg",
+     "external": true,
      "rank": 44
     },
     {
