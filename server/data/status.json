@@ -1,11 +1,11 @@
 {
- "updatedAt": 1798726440717,
+ "updatedAt": 1798759389467,
  "runs": 1,
- "durationMs": 215134,
+ "durationMs": 207136,
  "counts": {
-  "catalog": 604,
-  "charts": 398,
+  "catalog": 615,
+  "charts": 399,
   "warm": 13
  },
- "nextRunAt": 1798727040717
+ "nextRunAt": 1798759989467
 }
